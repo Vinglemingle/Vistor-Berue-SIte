@@ -9,12 +9,13 @@ slogan = "Virginia Tech, downtown, and the New River Valley."
 description = "Discover Virginia Tech, downtown Blacksburg, local dining, events, and the outdoor beauty of the New River Valley."
 SEOTitle = "Blacksburg, Virginia"
 custom_css = ["css/home-header.css", "css/visitor-planning.css"]
-custom_js = ["js/home-header.js", "js/accessibility-settings.js"]
+custom_js = ["js/home-header.js", "js/accessibility-settings.js", "js/site-search.js", "js/site-motion.js"]
 additional_menus = [
   { title = "About", href = "/about" },
   { title = "Things to Do", href = "/things-to-do" },
   { title = "Food & Dining", href = "/dining" },
   { title = "Where to Stay", href = "/stay" },
   { title = "Events", href = "/events" },
+  { title = "Weekend Guide", href = "/weekend-guide" },
   { title = "Plan Your Visit", href = "/plan-your-visit" },
 ]

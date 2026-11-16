@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en-us">
-<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1314&amp;path=livereload" data-no-instant defer></script>
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -26,8 +26,8 @@
     <meta property="og:type" content="article">
 
     
-    <meta property="og:image" content="http://localhost:1314//img/blue-ridge-hero.svg">
-    <meta property="twitter:image" content="http://localhost:1314//img/blue-ridge-hero.svg" />
+    <meta property="og:image" content="http://localhost:1313//img/blue-ridge-hero.svg">
+    <meta property="twitter:image" content="http://localhost:1313//img/blue-ridge-hero.svg" />
     
 
     
@@ -42,7 +42,7 @@
     <meta property="twitter:description" content="Build a flexible Blacksburg, Virginia visit with itinerary ideas, map links, Virginia Tech visitor information, and helpful planning tips." />
     
 
-    <meta property="og:url" content="http://localhost:1314/plan-your-visit/" />
+    <meta property="og:url" content="http://localhost:1313/plan-your-visit/" />
 
     
     <meta property="twitter:card" content="summary" />
@@ -76,7 +76,7 @@
     
     
     
-    <link rel="stylesheet" href="http://localhost:1314/css/home-header.css"><link rel="stylesheet" href="http://localhost:1314/css/visitor-planning.css">
+    <link rel="stylesheet" href="http://localhost:1313/css/home-header.css"><link rel="stylesheet" href="http://localhost:1313/css/visitor-planning.css">
 
     
     <script src="/js/jquery.min.js"></script>
@@ -92,9 +92,13 @@
 
     
     
-    <script src="http://localhost:1314/js/home-header.js"></script>
+    <script src="http://localhost:1313/js/home-header.js"></script>
     
-    <script src="http://localhost:1314/js/accessibility-settings.js"></script>
+    <script src="http://localhost:1313/js/accessibility-settings.js"></script>
+    
+    <script src="http://localhost:1313/js/site-search.js"></script>
+    
+    <script src="http://localhost:1313/js/site-motion.js"></script>
     
 
 </head>
@@ -141,6 +145,10 @@
                     
                     <li>
                         <a href="/events/" >Events</a>
+                    </li>
+                    
+                    <li>
+                        <a href="/weekend-guide/" >Weekend Guide</a>
                     </li>
                     
                     <li>
@@ -262,14 +270,33 @@
                 
                     <p>Make the most of your time in Blacksburg. Combine Virginia Tech, downtown, local food, and the New River Valley&rsquo;s outdoor spaces at a pace that feels right for you.</p>
 <h2 id="get-oriented">Get oriented</h2>
-<p>Search for an address, business, or attraction and open the results in Google Maps. Start with a few visitor favorites:</p>
+<p>Search for an address, business, or attraction and open the results in Google Maps. Type in the search box for suggestions, or choose a popular search to get started:</p>
 <form class="map-search-form" action="https://www.google.com/maps/search/" method="get" target="_blank" rel="noopener">
     <input type="hidden" name="api" value="1">
     <label for="blacksburg-map-query">Search for a place in Blacksburg</label>
     <div class="map-search-form__controls">
-        <input id="blacksburg-map-query" name="query" type="search" value="Blacksburg, Virginia" required>
+        <input id="blacksburg-map-query" name="query" type="search" list="blacksburg-map-suggestions" placeholder="Try campus, coffee, or a trail" autocomplete="off" aria-describedby="blacksburg-map-help" required>
         <button type="submit">Search maps</button>
     </div>
+    <datalist id="blacksburg-map-suggestions">
+        <option value="Downtown Blacksburg, Virginia">
+        <option value="Virginia Tech campus, Blacksburg">
+        <option value="Virginia Tech visitor parking">
+        <option value="Huckleberry Trail, Blacksburg">
+        <option value="Coffee shops in Blacksburg">
+        <option value="Restaurants in Blacksburg">
+        <option value="Hotels in Blacksburg">
+        <option value="Grocery stores in Blacksburg">
+    </datalist>
+    <p class="map-search-form__help" id="blacksburg-map-help">Type to see suggestions, or choose a popular search:</p>
+    <ul class="map-search-form__suggestions" aria-label="Popular Blacksburg searches">
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Downtown+Blacksburg+Virginia" target="_blank" rel="noopener">Downtown Blacksburg</a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Virginia+Tech+visitor+parking" target="_blank" rel="noopener">Virginia Tech visitor parking</a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Huckleberry+Trail+Blacksburg" target="_blank" rel="noopener">Huckleberry Trail</a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Coffee+shops+Blacksburg+Virginia" target="_blank" rel="noopener">Coffee &amp; breakfast</a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Restaurants+Blacksburg+Virginia" target="_blank" rel="noopener">Places to eat</a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Hotels+Blacksburg+Virginia" target="_blank" rel="noopener">Places to stay</a></li>
+    </ul>
 </form>
 
 <div class="feature-grid">

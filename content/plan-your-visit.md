@@ -7,7 +7,7 @@ Make the most of your time in Blacksburg. Combine Virginia Tech, downtown, local
 
 ## Get oriented
 
-Search for an address, business, or attraction and open the results in Google Maps. Start with a few visitor favorites:
+Search for an address, business, or attraction and open the results in Google Maps. Type in the search box for suggestions, or choose a popular search to get started:
 
 {{< map-search >}}
 
