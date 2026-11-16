@@ -1,10 +1,6 @@
 Welcome to Blacksburg, Virginia, a beautiful town known for its welcoming community, scenic landscapes, and rich history. Home to Virginia Tech, Blacksburg offers a unique combination of college-town energy and small-town charm. Visitors can explore the lively downtown area, enjoy local restaurants and shops, discover outdoor activities along its many trails, and experience the excitement of Hokie sports. Whether you are visiting for a weekend, exploring the outdoors, or attending a Virginia Tech event, Blacksburg has something for everyone. Come discover what makes Blacksburg a special place to visit!
 
-<div class="info-band">
-  <div class="info-band__item"><strong>1 day</strong><span>Campus, downtown, and dinner</span></div>
-  <div class="info-band__item"><strong>1 weekend</strong><span>Trail time plus local flavor</span></div>
-  <div class="info-band__item"><strong>1 easy plan</strong><span>Follow the weather, the calendar, and your mood</span></div>
-</div>
+{{< info-band "1 day" "Campus, downtown, and dinner" "1 weekend" "Trail time plus local flavor" "1 easy plan" "Follow the weather, the calendar, and your mood" >}}
 
 {{< visitor-note eyebrow="Start with what brings you here" title="Campus, downtown, or the trail." >}}
 Blacksburg makes an easy base for a Virginia Tech visit, a Hokies game, or a weekend in the New River Valley. Pick a starting point and take it from there.
@@ -18,12 +14,6 @@ Blacksburg makes an easy base for a Virginia Tech visit, a Hokies game, or a wee
 {{< feature-card eyebrow="On campus" title="See Hokie country" text="Make time for Virginia Tech, its campus, and the events that bring visitors to town." href="/events/" >}}
 {{< feature-card eyebrow="Make it a weekend" title="Stay a little longer" text="Choose a convenient home base and give yourself time to explore beyond one stop." href="/stay/" >}}
 {{< /card-grid >}}
-
-<div class="stat-grid">
-  <div class="stat-card"><span class="stat-card__value">3 easy moods</span><span class="stat-card__label">Campus day, outdoor day, or downtown day</span></div>
-  <div class="stat-card"><span class="stat-card__value">1 perfect pace</span><span class="stat-card__label">Take it slow and leave room for a surprise stop</span></div>
-  <div class="stat-card"><span class="stat-card__value">A lot to love</span><span class="stat-card__label">Food, trails, events, and mountain-town charm</span></div>
-</div>
 
 ## A good first day
 

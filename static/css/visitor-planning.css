@@ -103,9 +103,25 @@
 }
 
 .site-search__input:focus-visible,
-.site-search__suggestions button:focus-visible {
+.site-search__suggestions button:focus-visible,
+.site-search__clear:focus-visible {
     outline: 3px solid #f59e0b;
     outline-offset: 2px;
+}
+
+.site-search__clear {
+    min-height: 2.5rem;
+    margin-top: 0.5rem;
+    padding: 0.35rem 0.7rem;
+    color: var(--site-ink);
+    background: var(--site-card);
+    border: 1px solid var(--site-border);
+    font: inherit;
+    cursor: pointer;
+}
+
+.site-search__clear[hidden] {
+    display: none;
 }
 
 .site-search__status {
@@ -138,16 +154,33 @@
     text-decoration: underline;
 }
 
+.site-search__suggestions button[aria-pressed="true"] {
+    color: #ffffff;
+    background: var(--site-forest);
+    border-color: var(--site-forest);
+}
+
 .site-search__results {
-    padding-left: 1.25rem;
+    display: grid;
+    gap: 0.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
 }
 
 .site-search__result {
-    margin-bottom: 1rem;
+    margin: 0;
+    padding: 1rem;
+    border: 1px solid var(--site-border);
 }
 
 .site-search__result p {
     margin: 0.25rem 0 0;
+    color: var(--site-muted);
+}
+
+.site-search__result[hidden] {
+    display: none;
 }
 
 @media (max-width: 480px) {
@@ -1256,6 +1289,54 @@ html[data-high-contrast="true"] .visitor-note:hover {
     border-left-color: #ffffff !important;
     box-shadow: none;
     transform: none;
+}
+
+html[data-high-contrast="true"] .site-search,
+html[data-high-contrast="true"] .site-search__result,
+html[data-high-contrast="true"] .map-search-form,
+html[data-high-contrast="true"] .info-band__item,
+html[data-high-contrast="true"] .site-settings {
+    color: #ffffff !important;
+    background: #000000 !important;
+    border-color: #ffffff !important;
+    box-shadow: none;
+}
+
+html[data-high-contrast="true"] .site-search__input,
+html[data-high-contrast="true"] .map-search-form input,
+html[data-high-contrast="true"] .site-settings button,
+html[data-high-contrast="true"] #site-settings-reset,
+html[data-high-contrast="true"] .site-search__suggestions button,
+html[data-high-contrast="true"] .site-search__clear,
+html[data-high-contrast="true"] .map-search-form button {
+    color: #ffffff !important;
+    background: #000000 !important;
+    border-color: #ffffff !important;
+}
+
+html[data-high-contrast="true"] .site-settings *,
+html[data-high-contrast="true"] .site-search__result p,
+html[data-high-contrast="true"] .info-band__item strong,
+html[data-high-contrast="true"] .info-band__item span {
+    color: #ffffff !important;
+}
+
+html[data-high-contrast="true"] .site-settings .site-settings__group button[aria-pressed="true"],
+html[data-high-contrast="true"] .site-search__suggestions button[aria-pressed="true"] {
+    color: #000000 !important;
+    background: #ffff00 !important;
+    border-color: #ffff00 !important;
+}
+
+html[data-high-contrast="true"] .site-search a,
+html[data-high-contrast="true"] .site-main .post-container a {
+    color: #ffff00 !important;
+    text-decoration: underline !important;
+}
+
+html[data-high-contrast="true"] .site-search__input::placeholder {
+    color: #ffffff !important;
+    opacity: 1;
 }
 
 @media (prefers-reduced-motion: reduce) {

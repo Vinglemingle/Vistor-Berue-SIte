@@ -68,6 +68,7 @@ document.addEventListener('DOMContentLoaded', function () {
     function updateThemeControl() {
         var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
         themeToggleButton.setAttribute('aria-pressed', String(isDark));
+        themeToggleButton.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
     }
 
     settingsButton.addEventListener('click', function () {
@@ -82,6 +83,10 @@ document.addEventListener('DOMContentLoaded', function () {
 
     settingsPanel.addEventListener('click', function (event) {
         var target = event.target.closest('button');
+
+        if (!target) {
+            return;
+        }
 
         if (target === decreaseTextButton && settings.textSize > minimumTextSize) {
             updateSettings(function () { settings.textSize -= 1; });
@@ -114,6 +119,13 @@ document.addEventListener('DOMContentLoaded', function () {
             settingsPanel.hidden = true;
             settingsButton.setAttribute('aria-expanded', 'false');
             settingsButton.focus();
+        }
+    });
+
+    document.addEventListener('click', function (event) {
+        if (!settingsPanel.hidden && !settingsPanel.contains(event.target) && !settingsButton.contains(event.target)) {
+            settingsPanel.hidden = true;
+            settingsButton.setAttribute('aria-expanded', 'false');
         }
     });
 
