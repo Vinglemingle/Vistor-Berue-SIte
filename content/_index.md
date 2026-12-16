@@ -9,10 +9,10 @@ Blacksburg works equally well for a Virginia Tech visit, a Hokies game, or a wee
 ## The easiest way to explore Blacksburg
 
 {{< card-grid >}}
-{{< feature-card eyebrow="Outside" title="Take the scenic route" text="Find paved paths, fresh mountain air, and plenty of reasons to linger outdoors." href="/things-to-do/" image="/img/section-trail.svg" >}}
-{{< feature-card eyebrow="Around town" title="Follow your appetite" text="Look for coffee, a casual lunch, or a relaxed dinner wherever the day takes you." href="/dining/" image="/img/section-dining.svg" >}}
-{{< feature-card eyebrow="On campus" title="See Hokie country" text="Spend time at Virginia Tech and see what is happening around campus." href="/events/" image="/img/section-campus.svg" >}}
-{{< feature-card eyebrow="Make it a weekend" title="Stay a little longer" text="Choose a comfortable home base and give yourself time to explore." href="/stay/" image="/img/section-stay.svg" >}}
+{{< feature-card eyebrow="Outside" title="Take the scenic route" text="Find paved paths, fresh mountain air, and plenty of reasons to linger outdoors." href="/things-to-do/" >}}
+{{< feature-card eyebrow="Around town" title="Follow your appetite" text="Look for coffee, a casual lunch, or a relaxed dinner wherever the day takes you." href="/dining/" >}}
+{{< feature-card eyebrow="On campus" title="See Hokie country" text="Spend time at Virginia Tech and see what is happening around campus." href="/events/" >}}
+{{< feature-card eyebrow="Make it a weekend" title="Stay a little longer" text="Choose a comfortable home base and give yourself time to explore." href="/stay/" >}}
 {{< /card-grid >}}
 
 ## A good first day
@@ -33,10 +33,10 @@ Virginia Tech events bring plenty of energy—and more visitors. Check the [univ
 ## What kind of visit are you planning?
 
 {{< card-grid >}}
-{{< feature-card eyebrow="Game day" title="Plan around the crowd" text="Check the event calendar, parking, and lodging availability before you choose your dates." href="/events/" image="/img/section-events.svg" >}}
-{{< feature-card eyebrow="Trail day" title="Keep it outdoors" text="Pack water, check trail conditions, and plan a relaxed meal back in town." href="/things-to-do/" image="/img/section-trail.svg" >}}
-{{< feature-card eyebrow="Slow weekend" title="Take your time" text="Pick a comfortable base, add a few unplanned stops, and enjoy the town at your own pace." href="/weekend-guide/" image="/img/section-downtown.svg" >}}
-{{< feature-card eyebrow="Local flavor" title="Build a food-focused day" text="Browse the dining guide, compare locations, and leave a little space for dessert or a coffee break." href="/dining/" image="/img/section-dining.svg" >}}
+{{< feature-card eyebrow="Game day" title="Plan around the crowd" text="Check the event calendar, parking, and lodging availability before you choose your dates." href="/events/" >}}
+{{< feature-card eyebrow="Trail day" title="Keep it outdoors" text="Pack water, check trail conditions, and plan a relaxed meal back in town." href="/things-to-do/" >}}
+{{< feature-card eyebrow="Slow weekend" title="Take your time" text="Pick a comfortable base, add a few unplanned stops, and enjoy the town at your own pace." href="/weekend-guide/" >}}
+{{< feature-card eyebrow="Local flavor" title="Build a food-focused day" text="Browse the dining guide, compare locations, and leave a little space for dessert or a coffee break." href="/dining/" >}}
 {{< /card-grid >}}
 
 ## Make your own itinerary

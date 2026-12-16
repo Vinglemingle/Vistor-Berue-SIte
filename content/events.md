@@ -8,9 +8,9 @@ An event can give a visit a little extra spark. You might catch a campus gatheri
 ## See what's happening
 
 {{< card-grid >}}
-{{< feature-card eyebrow="The university calendar" title="Virginia Tech events" text="Browse campus events, lectures, performances, and other listings." href="https://events.vt.edu/" image="/img/section-events.svg" >}}
-{{< feature-card eyebrow="Visit & explore" title="Virginia Tech visitor guide" text="Find campus visit details, visitor parking information, and university events." href="https://www.vt.edu/visit.html" image="/img/section-campus.svg" >}}
-{{< feature-card eyebrow="Around the region" title="New River Valley happenings" text="Explore regional visitor information and see what is happening nearby." href="https://www.gotomontva.com/" image="/img/section-downtown.svg" >}}
+{{< feature-card eyebrow="The university calendar" title="Virginia Tech events" text="Browse campus events, lectures, performances, and other listings." href="https://events.vt.edu/" >}}
+{{< feature-card eyebrow="Visit & explore" title="Virginia Tech visitor guide" text="Find campus visit details, visitor parking information, and university events." href="https://www.vt.edu/visit.html" >}}
+{{< feature-card eyebrow="Around the region" title="New River Valley happenings" text="Explore regional visitor information and see what is happening nearby." href="https://www.gotomontva.com/" >}}
 {{< /card-grid >}}
 
 ## Make an event part of your itinerary

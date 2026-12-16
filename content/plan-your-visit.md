@@ -12,9 +12,9 @@ Search for an address, business, or attraction to open the results in Google Map
 {{< map-search >}}
 
 {{< card-grid >}}
-{{< feature-card eyebrow="Start downtown" title="Shops, cafés & local flavor" text="Get your bearings downtown and make a meal part of the stroll." href="https://www.google.com/maps/search/?api=1&query=Downtown+Blacksburg+Virginia" image="/img/section-downtown.svg" >}}
-{{< feature-card eyebrow="Hokie country" title="Virginia Tech campus" text="Plan a campus visit and check visitor parking before you arrive." href="https://www.vt.edu/visit.html" image="/img/section-campus.svg" >}}
-{{< feature-card eyebrow="Find your fresh air" title="Huckleberry Trail" text="Find trail access and maps for the paved route to Christiansburg." href="https://www.huckleberrytrail.org/" image="/img/section-trail.svg" >}}
+{{< feature-card eyebrow="Start downtown" title="Shops, cafés & local flavor" text="Get your bearings downtown and make a meal part of the stroll." href="https://www.google.com/maps/search/?api=1&query=Downtown+Blacksburg+Virginia" >}}
+{{< feature-card eyebrow="Hokie country" title="Virginia Tech campus" text="Plan a campus visit and check visitor parking before you arrive." href="https://www.vt.edu/visit.html" >}}
+{{< feature-card eyebrow="Find your fresh air" title="Huckleberry Trail" text="Find trail access and maps for the paved route to Christiansburg." href="https://www.huckleberrytrail.org/" >}}
 {{< /card-grid >}}
 
 ## Itinerary ideas
