@@ -19,3 +19,6 @@ additional_menus = [
   { title = "Weekend Guide", href = "/weekend-guide" },
   { title = "Plan Your Visit", href = "/plan-your-visit" },
 ]
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
