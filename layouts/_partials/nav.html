@@ -30,49 +30,7 @@
                     </li>
                     {{ end }}
                     <li><a href="{{ "search" | relURL }}" aria-label="Search this site"><i class="fa fa-search" aria-hidden="true"></i></a></li>
-                    <li>
-                        <button class="site-settings-toggle" id="site-settings-toggle" type="button" aria-expanded="false" aria-controls="site-settings">
-                            <i class="fa fa-cog" aria-hidden="true"></i>
-                            <span>Settings</span>
-                        </button>
-                    </li>
                 </ul>
-                <section class="site-settings" id="site-settings" aria-labelledby="site-settings-title" hidden>
-                    <h2 id="site-settings-title">Site settings</h2>
-                    <fieldset class="site-settings__group">
-                        <legend>Color theme</legend>
-                        <button type="button" id="theme-toggle" aria-label="Switch between light and dark theme" aria-pressed="false">
-                            <i class="fa fa-moon" aria-hidden="true"></i>
-                            <i class="fa fa-sun" aria-hidden="true" style="display: none;"></i>
-                            <span>Switch light / dark</span>
-                        </button>
-                    </fieldset>
-                    <fieldset class="site-settings__group">
-                        <legend>Device layout</legend>
-                        <div class="site-settings__choices" role="group" aria-label="Choose a device layout">
-                            <button type="button" id="device-mode-phone" aria-pressed="false">
-                                <i class="fa fa-mobile" aria-hidden="true"></i>
-                                <span>Phone</span>
-                            </button>
-                            <button type="button" id="device-mode-laptop" aria-pressed="true">
-                                <i class="fa fa-laptop" aria-hidden="true"></i>
-                                <span>Laptop</span>
-                            </button>
-                        </div>
-                    </fieldset>
-                    <fieldset class="site-settings__group">
-                        <legend>Reading options</legend>
-                        <div class="site-settings__text-size">
-                            <span>Text size</span>
-                            <button type="button" id="text-size-decrease" aria-label="Decrease text size">−</button>
-                            <span id="text-size-value" aria-live="polite">100%</span>
-                            <button type="button" id="text-size-increase" aria-label="Increase text size">+</button>
-                        </div>
-                        <button type="button" id="high-contrast-toggle" aria-pressed="false">High contrast</button>
-                        <button type="button" id="underline-links-toggle" aria-pressed="false">Underline links</button>
-                    </fieldset>
-                    <button type="button" id="site-settings-reset">Reset settings</button>
-                </section>
             </div>
         </div>
     </div>
