@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="title desc">
+  <title id="title">A place to stay</title>
+  <desc id="desc">A cozy lodging building beneath mountain sunset colors.</desc>
+  <rect width="800" height="480" fill="#d9b36f"/>
+  <circle cx="620" cy="118" r="58" fill="#f5dea0"/>
+  <path d="M0 260l170-145 150 120 155-130 325 188v187H0z" fill="#6f846b"/>
+  <path d="M0 330l250-118 160 86 180-96 210 114v164H0z" fill="#344f40"/>
+  <rect x="205" y="215" width="390" height="215" rx="5" fill="#ede4cf"/>
+  <polygon points="170,215 400,95 630,215" fill="#263b34"/>
+  <rect x="258" y="265" width="82" height="76" fill="#6f9b98"/>
+  <rect x="460" y="265" width="82" height="76" fill="#6f9b98"/>
+  <rect x="365" y="305" width="70" height="125" fill="#a87543"/>
+  <path d="M0 430h800v50H0z" fill="#9d8a63"/>
+</svg>

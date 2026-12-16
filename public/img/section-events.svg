@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="title desc">
+  <title id="title">Blacksburg events</title>
+  <desc id="desc">A stage and celebration in a lively evening setting.</desc>
+  <rect width="800" height="480" fill="#263b34"/>
+  <circle cx="400" cy="180" r="118" fill="#c09254"/>
+  <circle cx="400" cy="180" r="86" fill="#f1d58d"/>
+  <rect x="120" y="210" width="560" height="190" fill="#405d50"/>
+  <polygon points="120,210 400,70 680,210" fill="#efe4c8"/>
+  <rect x="175" y="235" width="450" height="120" fill="#18372e"/>
+  <g fill="#e7b95f">
+    <circle cx="240" cy="298" r="18"/><circle cx="315" cy="298" r="18"/><circle cx="485" cy="298" r="18"/><circle cx="560" cy="298" r="18"/>
+  </g>
+  <path d="M400 235v120" stroke="#efe4c8" stroke-width="12"/>
+  <path d="M80 420h640" stroke="#c09254" stroke-width="14"/>
+</svg>

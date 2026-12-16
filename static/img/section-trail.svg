@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="title desc">
+  <title id="title">Huckleberry Trail</title>
+  <desc id="desc">A winding paved trail through wooded mountain scenery.</desc>
+  <rect width="800" height="480" fill="#bfcbb2"/>
+  <circle cx="618" cy="92" r="48" fill="#f7dfa0"/>
+  <path d="M0 235L170 130l150 95 155-105 325 150v210H0z" fill="#78906f"/>
+  <path d="M0 300l180-90 130 70 150-85 340 125v160H0z" fill="#4b6950"/>
+  <path d="M0 390c172-42 290-14 380 90H0z" fill="#263b34"/>
+  <path d="M330 480c18-75 50-112 118-148 59-31 86-69 87-128" fill="none" stroke="#d9cdb1" stroke-width="76"/>
+  <path d="M330 480c18-75 50-112 118-148 59-31 86-69 87-128" fill="none" stroke="#eee7d4" stroke-width="58"/>
+  <g fill="#18372e">
+    <path d="M105 300l55-130 55 130h-34v92h-42v-92z"/><path d="M640 290l48-112 48 112h-29v82h-38v-82z"/>
+    <path d="M570 354l36-86 36 86h-22v62h-29v-62z"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="title desc">
+  <title id="title">Downtown Blacksburg</title>
+  <desc id="desc">A colorful downtown street with shops and trees.</desc>
+  <rect width="800" height="480" fill="#bfcfca"/>
+  <path d="M0 160L190 78l170 82 170-112 270 120v312H0z" fill="#708872"/>
+  <rect x="0" y="270" width="800" height="210" fill="#4b5960"/>
+  <rect x="70" y="190" width="170" height="170" fill="#efe6d2"/>
+  <rect x="260" y="230" width="210" height="130" fill="#dcae65"/>
+  <rect x="490" y="180" width="230" height="180" fill="#ede1c6"/>
+  <g fill="#263b34">
+    <rect x="95" y="228" width="55" height="82"/><rect x="170" y="228" width="45" height="82"/>
+    <rect x="290" y="260" width="70" height="100"/><rect x="380" y="260" width="60" height="100"/>
+    <rect x="520" y="218" width="62" height="142"/><rect x="625" y="218" width="65" height="142"/>
+  </g>
+  <path d="M0 390h800" stroke="#e8e2d2" stroke-width="12" stroke-dasharray="50 42"/>
+  <g fill="#244b3e"><circle cx="38" cy="255" r="46"/><circle cx="748" cy="245" r="52"/></g>
+</svg>

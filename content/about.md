@@ -12,9 +12,9 @@ Virginia Tech helps set the rhythm here. The campus brings in students, families
 ## Start with what brings you here
 
 {{< card-grid >}}
-{{< feature-card eyebrow="Campus & community" title="Meet Hokie country" text="Find campus visit information, visitor parking guidance, and the Virginia Tech events calendar." href="/things-to-do/" >}}
-{{< feature-card eyebrow="Local character" title="Make time for downtown" text="Browse independent shops, find a place to eat, and enjoy the gathering spots around town." href="/dining/" >}}
-{{< feature-card eyebrow="Wide open spaces" title="Get out into the valley" text="Find trail ideas and outdoor inspiration for a day in the fresh air." href="/things-to-do/" >}}
+{{< feature-card eyebrow="Campus & community" title="Meet Hokie country" text="Find campus visit information, visitor parking guidance, and the Virginia Tech events calendar." href="/things-to-do/" image="/img/section-campus.svg" >}}
+{{< feature-card eyebrow="Local character" title="Make time for downtown" text="Browse independent shops, find a place to eat, and enjoy the gathering spots around town." href="/dining/" image="/img/section-downtown.svg" >}}
+{{< feature-card eyebrow="Wide open spaces" title="Get out into the valley" text="Find trail ideas and outdoor inspiration for a day in the fresh air." href="/things-to-do/" image="/img/section-trail.svg" >}}
 {{< /card-grid >}}
 
 {{< visitor-note eyebrow="A note for visitors" title="Come curious, leave flexible" >}}

@@ -3,7 +3,13 @@
 {{- if not $external -}}
     {{- $href = $href | relURL -}}
 {{- end -}}
-<a class="feature-card" href="{{ $href }}"{{ if $external }} target="_blank" rel="noopener noreferrer"{{ end }}>
+{{- $image := .Get "image" -}}
+<a class="feature-card{{ if $image }} feature-card--has-image{{ end }}" href="{{ $href }}"{{ if $external }} target="_blank" rel="noopener noreferrer"{{ end }}>
+    {{- if $image }}
+    <span class="feature-card__image" aria-hidden="true">
+        <img src="{{ $image | relURL }}" alt="" loading="lazy" decoding="async">
+    </span>
+    {{- end }}
     <span class="feature-card__eyebrow">{{ .Get "eyebrow" }}</span>
     <span class="feature-card__title">{{ .Get "title" }}</span>
     <span class="feature-card__text">{{ .Get "text" }}</span>

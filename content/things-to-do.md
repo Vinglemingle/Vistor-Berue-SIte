@@ -8,10 +8,10 @@ A good Blacksburg day can mix campus, downtown, and a little time outside. Choos
 ## Choose your adventure
 
 {{< card-grid >}}
-{{< feature-card eyebrow="Walk, roll, wander" title="Explore the Huckleberry Trail" text="The paved trail connects Blacksburg and Christiansburg. Check its organization for current maps and conditions." href="https://www.huckleberrytrail.org/" >}}
-{{< feature-card eyebrow="A campus with character" title="Visit Virginia Tech" text="Plan a campus tour, look into visitor parking, and see the campus highlights." href="https://www.vt.edu/visit.html" >}}
-{{< feature-card eyebrow="Art, music & ideas" title="See what's on" text="Look for performances, exhibitions, lectures, and other campus events." href="https://events.vt.edu/" >}}
-{{< feature-card eyebrow="A little farther afield" title="Explore the New River Valley" text="Find regional ideas for hiking, biking, paddling, and scenic drives." href="https://stepintoblacksburg.org/" >}}
+{{< feature-card eyebrow="Walk, roll, wander" title="Explore the Huckleberry Trail" text="The paved trail connects Blacksburg and Christiansburg. Check its organization for current maps and conditions." href="https://www.huckleberrytrail.org/" image="/img/section-trail.svg" >}}
+{{< feature-card eyebrow="A campus with character" title="Visit Virginia Tech" text="Plan a campus tour, look into visitor parking, and see the campus highlights." href="https://www.vt.edu/visit.html" image="/img/section-campus.svg" >}}
+{{< feature-card eyebrow="Art, music & ideas" title="See what's on" text="Look for performances, exhibitions, lectures, and other campus events." href="https://events.vt.edu/" image="/img/section-events.svg" >}}
+{{< feature-card eyebrow="A little farther afield" title="Explore the New River Valley" text="Find regional ideas for hiking, biking, paddling, and scenic drives." href="https://stepintoblacksburg.org/" image="/img/section-downtown.svg" >}}
 {{< /card-grid >}}
 
 ## Take campus at your own pace

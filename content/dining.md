@@ -8,9 +8,9 @@ Good food belongs in every Blacksburg itinerary. Plan for quick coffee before ca
 ## Find your table
 
 {{< card-grid >}}
-{{< feature-card eyebrow="An easy place to begin" title="Browse downtown" text="Look for cafés and restaurants close to downtown shops." href="https://www.google.com/maps/search/?api=1&query=restaurants+downtown+Blacksburg+Virginia" >}}
-{{< feature-card eyebrow="Between campus stops" title="Eat near Virginia Tech" text="Check nearby options, then confirm the route and opening hours before you go." href="https://www.google.com/maps/search/?api=1&query=restaurants+near+Virginia+Tech+Blacksburg" >}}
-{{< feature-card eyebrow="Slow it down" title="Make dinner the destination" text="Explore more of Blacksburg and leave time to enjoy the evening." href="https://www.google.com/maps/search/?api=1&query=restaurants+Blacksburg+Virginia" >}}
+{{< feature-card eyebrow="An easy place to begin" title="Browse downtown" text="Look for cafés and restaurants close to downtown shops." href="https://www.google.com/maps/search/?api=1&query=restaurants+downtown+Blacksburg+Virginia" image="/img/section-downtown.svg" >}}
+{{< feature-card eyebrow="Between campus stops" title="Eat near Virginia Tech" text="Check nearby options, then confirm the route and opening hours before you go." href="https://www.google.com/maps/search/?api=1&query=restaurants+near+Virginia+Tech+Blacksburg" image="/img/section-dining.svg" >}}
+{{< feature-card eyebrow="Slow it down" title="Make dinner the destination" text="Explore more of Blacksburg and leave time to enjoy the evening." href="https://www.google.com/maps/search/?api=1&query=restaurants+Blacksburg+Virginia" image="/img/section-dining.svg" >}}
 {{< /card-grid >}}
 
 ## Follow your appetite

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="title desc">
+  <title id="title">Virginia Tech campus</title>
+  <desc id="desc">A stylized campus building with green hills and a warm sky.</desc>
+  <rect width="800" height="480" fill="#d9c7a2"/>
+  <circle cx="650" cy="105" r="58" fill="#f5e1ad"/>
+  <path d="M0 300L155 205l130 78 170-120 345 137v180H0z" fill="#4d6956"/>
+  <path d="M0 350l205-92 145 55 180-75 270 112v130H0z" fill="#244b3e"/>
+  <rect x="205" y="214" width="390" height="184" rx="4" fill="#efe8d8"/>
+  <rect x="238" y="246" width="324" height="152" fill="#c8b99e"/>
+  <rect x="315" y="170" width="170" height="228" fill="#b6a27e"/>
+  <polygon points="300,170 400,108 500,170" fill="#8f3030"/>
+  <rect x="371" y="142" width="58" height="256" fill="#ede4cf"/>
+  <rect x="255" y="270" width="42" height="64" fill="#5f7d75"/>
+  <rect x="503" y="270" width="42" height="64" fill="#5f7d75"/>
+  <rect x="382" y="274" width="36" height="124" fill="#263b34"/>
+  <path d="M90 398c95-30 158-21 238 0m144 0c87-28 152-20 238 2" fill="none" stroke="#d6b56d" stroke-width="16"/>
+  <g fill="#18372e"><circle cx="118" cy="342" r="34"/><circle cx="682" cy="338" r="38"/><circle cx="735" cy="362" r="28"/></g>
+</svg>

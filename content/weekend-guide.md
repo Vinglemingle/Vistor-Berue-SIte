@@ -8,9 +8,9 @@ Blacksburg is easy to enjoy over a weekend without filling every hour. Pick one 
 ## A weekend built for wandering
 
 {{< card-grid >}}
-{{< feature-card eyebrow="Friday night" title="Ease into town" text="Check in and enjoy an evening stroll around downtown or campus, followed by dinner." href="/dining/" >}}
-{{< feature-card eyebrow="Saturday" title="Choose your main event" text="Walk campus, follow a trail, or browse local stops before dinner in town." href="/things-to-do/" >}}
-{{< feature-card eyebrow="Sunday" title="Take it slow" text="Start with coffee and a scenic walk, then make time for one last stop before leaving." href="/plan-your-visit/" >}}
+{{< feature-card eyebrow="Friday night" title="Ease into town" text="Check in and enjoy an evening stroll around downtown or campus, followed by dinner." href="/dining/" image="/img/section-downtown.svg" >}}
+{{< feature-card eyebrow="Saturday" title="Choose your main event" text="Walk campus, follow a trail, or browse local stops before dinner in town." href="/things-to-do/" image="/img/section-events.svg" >}}
+{{< feature-card eyebrow="Sunday" title="Take it slow" text="Start with coffee and a scenic walk, then make time for one last stop before leaving." href="/plan-your-visit/" image="/img/section-trail.svg" >}}
 {{< /card-grid >}}
 
 ## A simple two-day rhythm

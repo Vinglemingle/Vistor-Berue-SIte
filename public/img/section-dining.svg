@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="title desc">
+  <title id="title">Blacksburg dining</title>
+  <desc id="desc">A welcoming cafe table with coffee and pastries.</desc>
+  <rect width="800" height="480" fill="#d7c49a"/>
+  <rect x="70" y="70" width="660" height="340" rx="18" fill="#f3eddf"/>
+  <circle cx="400" cy="268" r="108" fill="#b9854c"/>
+  <circle cx="400" cy="268" r="82" fill="#eee0b9"/>
+  <circle cx="400" cy="268" r="58" fill="#faf5e8"/>
+  <ellipse cx="400" cy="268" rx="38" ry="30" fill="#7a4b30"/>
+  <path d="M438 240h92c32 0 32 58 0 58h-92" fill="none" stroke="#244b3e" stroke-width="18"/>
+  <ellipse cx="400" cy="268" rx="24" ry="18" fill="#d6ad74"/>
+  <g fill="#c09254"><circle cx="235" cy="322" r="24"/><circle cx="565" cy="218" r="22"/></g>
+  <path d="M185 150h430" stroke="#244b3e" stroke-width="10"/>
+</svg>
