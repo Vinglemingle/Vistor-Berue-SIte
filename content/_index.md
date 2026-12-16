@@ -1,10 +1,6 @@
 Welcome to Blacksburg, Virginia—a place where Virginia Tech energy meets small-town warmth. Spend the day strolling downtown, finding a good meal, taking in the campus, or following a trail into the New River Valley. From a quick campus visit to a full weekend of Hokie traditions and outdoor time, it is easy to settle into the town's relaxed rhythm.
 
-<div class="info-band">
-  <div class="info-band__item"><strong>1 day</strong><span>Campus, downtown, and dinner</span></div>
-  <div class="info-band__item"><strong>1 weekend</strong><span>Trail time plus local flavor</span></div>
-  <div class="info-band__item"><strong>1 easy plan</strong><span>Start with the weather, the calendar, and your mood</span></div>
-</div>
+{{< info-band "1 day" "Campus, downtown, and dinner" "1 weekend" "Trail time plus local flavor" "1 easy plan" "Follow the weather, the calendar, and your mood" >}}
 
 {{< visitor-note eyebrow="Start with what brings you here" title="Campus, downtown, or the trail." >}}
 Blacksburg works equally well for a Virginia Tech visit, a Hokies game, or a weekend in the New River Valley. Choose a starting point, then let the day unfold.
@@ -18,12 +14,6 @@ Blacksburg works equally well for a Virginia Tech visit, a Hokies game, or a wee
 {{< feature-card eyebrow="On campus" title="See Hokie country" text="Spend time at Virginia Tech and see what is happening around campus." href="/events/" >}}
 {{< feature-card eyebrow="Make it a weekend" title="Stay a little longer" text="Choose a comfortable home base and give yourself time to explore." href="/stay/" >}}
 {{< /card-grid >}}
-
-<div class="stat-grid">
-  <div class="stat-card"><span class="stat-card__value">3 easy moods</span><span class="stat-card__label">Campus day, outdoor day, or downtown day</span></div>
-  <div class="stat-card"><span class="stat-card__value">1 perfect pace</span><span class="stat-card__label">Take it slow and leave room for a surprise stop</span></div>
-  <div class="stat-card"><span class="stat-card__value">Plenty to love</span><span class="stat-card__label">Good food, local trails, lively events, and mountain-town character</span></div>
-</div>
 
 ## A good first day
 
