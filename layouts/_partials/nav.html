@@ -16,7 +16,7 @@
         <div id="huxblog_navbar">
             <div class="navbar-collapse">
                 <ul class="nav navbar-nav navbar-right" aria-label="Site menu">
-                    <li><a href="{{ "/" | relLangURL }}">All Posts</a></li>
+                    <li><a href="{{ "/" | relLangURL }}">Visitor Guides</a></li>
                     {{ if not .Site.Params.omit_categories }}
                         {{ range $name, $taxonomy := .Site.Taxonomies.categories }}
                         <li><a href="{{ "categories/" | relLangURL }}{{ $name | urlize }}/">{{ $name }}</a></li>

@@ -1,4 +1,9 @@
-<a class="feature-card" href="{{ .Get "href" | relURL }}">
+{{- $href := .Get "href" -}}
+{{- $external := or (hasPrefix $href "http://") (hasPrefix $href "https://") -}}
+{{- if not $external -}}
+    {{- $href = $href | relURL -}}
+{{- end -}}
+<a class="feature-card" href="{{ $href }}"{{ if $external }} target="_blank" rel="noopener noreferrer"{{ end }}>
     <span class="feature-card__eyebrow">{{ .Get "eyebrow" }}</span>
     <span class="feature-card__title">{{ .Get "title" }}</span>
     <span class="feature-card__text">{{ .Get "text" }}</span>
