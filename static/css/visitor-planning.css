@@ -407,6 +407,67 @@ html[data-theme="dark"] .navbar-custom {
     line-height: 1.5;
 }
 
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.75rem;
+}
+
+.hero-action {
+    display: inline-flex;
+    min-height: 3.25rem;
+    align-items: center;
+    justify-content: center;
+    gap: 1.25rem;
+    padding: 0.75rem 1.1rem;
+    font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+    font-size: 0.82rem;
+    font-weight: 800;
+    letter-spacing: 0.035em;
+    text-decoration: none;
+    box-shadow: 0 12px 28px rgba(8, 24, 20, 0.16);
+    transition: transform 180ms ease, background-color 180ms ease, border-color 180ms ease;
+}
+
+.hero-action span {
+    font-size: 1.25em;
+    transition: transform 180ms ease;
+}
+
+.hero-action--primary {
+    color: #18372e !important;
+    background: #f2c77f;
+    border: 1px solid #f2c77f;
+}
+
+.hero-action--secondary {
+    color: #ffffff !important;
+    background: rgba(24, 55, 46, 0.28);
+    border: 1px solid rgba(255, 255, 255, 0.72);
+}
+
+.hero-action:hover,
+.hero-action:focus-visible {
+    transform: translateY(-2px);
+}
+
+.hero-action--primary:hover,
+.hero-action--primary:focus-visible {
+    background: #f7daa2;
+    border-color: #f7daa2;
+}
+
+.hero-action--secondary:hover,
+.hero-action--secondary:focus-visible {
+    background: rgba(24, 55, 46, 0.62);
+    border-color: #ffffff;
+}
+
+.hero-action:hover span {
+    transform: translateX(4px);
+}
+
 .navbar-custom.is-fixed {
     background: rgba(24, 55, 46, 0.97);
     border-bottom-color: rgba(255, 255, 255, 0.16);

@@ -1,4 +1,4 @@
-Welcome to Blacksburg, Virginia, a beautiful town known for its welcoming community, scenic landscapes, and rich history. Home to Virginia Tech, Blacksburg offers a unique combination of college-town energy and small-town charm. Visitors can explore the lively downtown area, enjoy local restaurants and shops, discover outdoor activities along its many trails, and experience the excitement of Hokie sports. Whether you are visiting for a weekend, exploring the outdoors, or attending a Virginia Tech event, Blacksburg has something for everyone. Come discover what makes Blacksburg a special place to visit!
+A college town where mountain air meets Main Street. Spend an afternoon under the shade of Virginia Tech's campus, follow a trail into the New River Valley, and finish with dinner in downtown Blacksburg. One clear plan makes the whole region feel close.
 
 {{< info-band "1 day" "Campus, downtown, and dinner" "1 weekend" "Trail time plus local flavor" "1 easy plan" "Follow the weather, the calendar, and your mood" >}}
 
