@@ -5,6 +5,10 @@ description: "Explore Virginia Tech, downtown Blacksburg, the Huckleberry Trail,
 
 A good Blacksburg day can mix campus, downtown, and a little time outside. Choose one main stop, then leave room to follow your curiosity.
 
+{{< destination-gallery >}}
+
+{{< map-embed title="Map of things to do in Blacksburg, Virginia" src="https://www.google.com/maps?q=Virginia+Tech,+Blacksburg,+Virginia&output=embed" >}}
+
 ## Choose your adventure
 
 {{< card-grid >}}

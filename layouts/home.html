@@ -2,10 +2,14 @@
 <header class="intro-header home-header" style="background-image: url('{{ .Site.Params.header_image | relURL }}')">
     <div class="container">
         <div class="row">
-            <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+            <div class="col-lg-10 col-lg-offset-1 col-md-12">
                 <div class="site-heading">
-                    <h1>{{ .Site.Title }}</h1>
+                    <h1>Welcome to <span>Blacksburg, Virginia</span></h1>
                     <span class="subheading">{{ .Site.Params.slogan }}</span>
+                    <div class="hero-actions" aria-label="Featured visitor links">
+                        <a class="hero-action hero-action--primary" href="/weekend-guide/">Plan a weekend <span aria-hidden="true">→</span></a>
+                        <a class="hero-action hero-action--secondary" href="/things-to-do/">Explore Blacksburg <span aria-hidden="true">→</span></a>
+                    </div>
                 </div>
             </div>
         </div>

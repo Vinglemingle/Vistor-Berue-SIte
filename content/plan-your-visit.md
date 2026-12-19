@@ -11,6 +11,8 @@ Search for an address, business, or attraction to open the results in Google Map
 
 {{< map-search >}}
 
+{{< map-embed title="Interactive map of Blacksburg, Virginia" >}}
+
 {{< card-grid >}}
 {{< feature-card eyebrow="Start downtown" title="Shops, cafés & local flavor" text="Get your bearings downtown and make a meal part of the stroll." href="https://www.google.com/maps/search/?api=1&query=Downtown+Blacksburg+Virginia" >}}
 {{< feature-card eyebrow="Hokie country" title="Virginia Tech campus" text="Plan a campus visit and check visitor parking before you arrive." href="https://www.vt.edu/visit.html" >}}

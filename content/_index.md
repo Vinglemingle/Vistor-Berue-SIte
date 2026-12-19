@@ -1,5 +1,7 @@
 Welcome to Blacksburg, Virginia—a place where Virginia Tech energy meets small-town warmth. Spend the day strolling downtown, finding a good meal, taking in the campus, or following a trail into the New River Valley. From a quick campus visit to a full weekend of Hokie traditions and outdoor time, it is easy to settle into the town's relaxed rhythm.
 
+{{< map-embed title="Interactive map of Blacksburg, Virginia" >}}
+
 {{< info-band "1 day" "Campus, downtown, and dinner" "1 weekend" "Trail time plus local flavor" "1 easy plan" "Follow the weather, the calendar, and your mood" >}}
 
 {{< visitor-note eyebrow="Start with what brings you here" title="Campus, downtown, or the trail." >}}

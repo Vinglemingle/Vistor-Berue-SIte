@@ -3,7 +3,7 @@
         return;
     }
 
-    var revealSelector = '.site-main .post-container > h2, .site-main .post-container > h3, .site-main .post-container > p, .site-main .post-container > ul > li, .site-main .post-container > ol > li, .feature-card, .visitor-note, .map-search-form, .site-search__result';
+    var revealSelector = '.site-main .post-container > h2, .site-main .post-container > h3, .site-main .post-container > p, .site-main .post-container > ul > li, .site-main .post-container > ol > li, .feature-card, .visitor-note, .map-search-form, .destination-map, .destination-gallery figure, .site-search__result';
 
     document.documentElement.classList.add('has-motion');
 

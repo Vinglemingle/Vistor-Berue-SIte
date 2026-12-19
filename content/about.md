@@ -5,6 +5,8 @@ description: "Get to know Blacksburg, Virginia: a welcoming college town with Ap
 
 Blacksburg sits in the New River Valley of Southwest Virginia, where the pace of Virginia Tech meets the quieter side of a mountain town. Spend a few hours walking campus, browsing downtown, catching a show, or finding fresh air outside town.
 
+{{< destination-gallery >}}
+
 ## A town shaped by place
 
 Virginia Tech helps set the rhythm here. The campus brings in students, families, alumni, researchers, and visitors, while downtown offers a chance to browse, eat, and meet the community. Just beyond the blocks of town, wooded trails and ridgelines lead into the wider New River Valley.

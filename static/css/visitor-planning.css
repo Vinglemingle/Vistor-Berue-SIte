@@ -214,10 +214,10 @@ html[data-theme="light"] {
 }
 
 html[data-theme="dark"] {
-    --site-paper: #171d19;
-    --site-card: #202821;
-    --site-ink: #eee9dc;
-    --site-muted: #b8b7aa;
+    --site-paper: #202a27;
+    --site-card: #29332f;
+    --site-ink: #fffaf0;
+    --site-muted: #dedbd1;
     --site-border: rgba(238, 233, 220, 0.18);
     --color-bg: var(--site-paper);
     --color-text-main: var(--site-ink);
@@ -348,16 +348,28 @@ html[data-theme="dark"] .navbar-custom {
 }
 
 .intro-header .site-heading h1 {
-    max-width: 15ch;
+    max-width: 16ch;
     margin: 0;
     color: #ffffff;
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: clamp(3rem, 6.5vw, 6rem);
-    font-weight: 400;
-    line-height: 0.98;
-    letter-spacing: -0.035em;
+    font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+    font-size: clamp(4rem, 8.5vw, 8.25rem);
+    font-weight: 900;
+    line-height: 0.88;
+    letter-spacing: -0.06em;
     text-wrap: balance;
     text-shadow: 0 1px 12px rgba(0, 0, 0, 0.18);
+}
+
+.home-header .container {
+    max-width: 1500px;
+}
+
+.home-header .site-heading {
+    margin-left: 5vw;
+}
+
+.intro-header .site-heading h1 span {
+    display: block;
 }
 
 .intro-header .site-heading::before {
@@ -572,14 +584,14 @@ html[data-theme="dark"] .site-main .post-container a:hover {
 }
 
 .home-content {
-    max-width: 1120px;
+    max-width: 1500px;
 }
 
 .content-panel {
-    max-width: 1080px;
+    max-width: 1460px;
     margin-right: auto;
     margin-left: auto;
-    padding: 0 clamp(1.5rem, 4vw, 3rem);
+    padding: 0 clamp(1.5rem, 5vw, 5rem);
     background: transparent;
     border: 0;
     border-radius: 0;
@@ -591,13 +603,48 @@ html[data-theme="dark"] .site-main .post-container a:hover {
 }
 
 .home-content__body > p:first-child {
-    max-width: 760px;
-    margin: 0 0 2.5rem;
+    max-width: 980px;
+    margin: 0 0 2.5rem 7%;
     color: var(--site-muted);
     font-family: Georgia, "Times New Roman", serif;
-    font-size: clamp(21px, 2.3vw, 29px);
+    font-size: clamp(24px, 2.6vw, 34px);
+    font-weight: 700;
     line-height: 1.55;
     text-wrap: pretty;
+}
+
+.home-content__body > h3 + ul,
+.page-content__body > h3 + ul {
+    display: block;
+    margin: 1.25rem 0 2.25rem 1.25rem;
+    padding: 0 0 0 1.25rem;
+    list-style: disc;
+}
+
+.home-content__body > h3 + ul li,
+.page-content__body > h3 + ul li {
+    display: list-item;
+    min-height: 0;
+    margin: 0.55rem 0;
+    padding: 0;
+    border: 0;
+    color: var(--site-ink);
+    background: transparent;
+}
+
+.home-content__body > h3 + ul a,
+.page-content__body > h3 + ul a {
+    display: inline;
+    min-height: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+}
+
+.home-content__body > h3 + ul a::after,
+.page-content__body > h3 + ul a::after {
+    content: none;
 }
 
 .home-content__body > h2 {
@@ -823,7 +870,7 @@ html[data-theme="dark"] .site-main .post-container .visitor-note a {
 }
 
 .site-main article > .container {
-    max-width: 1040px;
+    max-width: 1500px;
 }
 
 .site-main article .post-container {
@@ -962,6 +1009,132 @@ html[data-high-contrast="true"] .site-main {
     .navbar-custom .navbar-nav.navbar-right {
         display: block;
     }
+}
+
+/* Destination-editorial treatment inspired by large city tourism sites. */
+html[data-theme="light"] .navbar-custom,
+html[data-theme="light"] .navbar-custom.is-fixed {
+    background: #ffffff !important;
+    border-bottom: 1px solid #dedbd2;
+    box-shadow: 0 3px 18px rgba(24, 55, 46, 0.08);
+}
+
+html[data-theme="light"] .navbar-custom .navbar-brand,
+html[data-theme="light"] .navbar-custom .nav li a {
+    color: #18372e !important;
+}
+
+html[data-theme="light"] .navbar-custom .nav li a:hover,
+html[data-theme="light"] .navbar-custom .nav li a:focus {
+    color: #a35d2b !important;
+}
+
+html[data-theme="light"] .navbar-custom .navbar-toggle {
+    background: #18372e !important;
+    border-color: #18372e !important;
+}
+
+html[data-theme="light"] .navbar-custom .navbar-toggle .icon-bar {
+    background-color: #ffffff !important;
+}
+
+.navbar-custom .navbar-brand {
+    font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+    font-size: 1.05rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.navbar-custom .nav li a {
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.105em;
+    text-transform: uppercase;
+}
+
+.intro-header {
+    background-position: center 52%;
+}
+
+.intro-header::before {
+    background:
+        linear-gradient(90deg, rgba(13, 31, 26, 0.78) 0%, rgba(13, 31, 26, 0.38) 48%, rgba(13, 31, 26, 0.08) 78%),
+        linear-gradient(0deg, rgba(13, 31, 26, 0.32), transparent 48%);
+}
+
+.intro-header .site-heading::before {
+    color: #ffffff;
+    font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+    font-size: 0.68rem;
+    letter-spacing: 0.22em;
+}
+
+.intro-header .site-heading h1 {
+    max-width: 16ch;
+    font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+    font-size: clamp(4rem, 8.5vw, 8.25rem);
+    font-weight: 900;
+    letter-spacing: -0.06em;
+    line-height: 0.88;
+    text-transform: uppercase;
+}
+
+.intro-header .site-heading .subheading {
+    max-width: 32rem;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(18px, 1.8vw, 23px);
+}
+
+.home-main {
+    padding-top: 3.5rem;
+}
+
+.home-content__body > h2 {
+    font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+    font-size: clamp(1.9rem, 3.4vw, 3.1rem);
+    font-weight: 900;
+    letter-spacing: -0.035em;
+    line-height: 0.95;
+    text-transform: uppercase;
+}
+
+.feature-card {
+    min-height: 13.5rem;
+    padding: 1.75rem 1.1rem 1.5rem 0;
+}
+
+.feature-card__eyebrow,
+.visitor-note__eyebrow {
+    font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+    letter-spacing: 0.16em;
+}
+
+.feature-card__title {
+    font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+    font-size: 1.45em;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+.feature-card__action {
+    font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+    text-transform: uppercase;
+}
+
+@media (max-width: 767px) {
+    .navbar-custom .navbar-brand {
+        padding-top: 1.15rem;
+        font-size: 0.88rem;
+    }
+
+    .intro-header .site-heading {
+        padding-top: 4.5rem;
+    }
+
+    .intro-header .site-heading h1 {
+        font-size: clamp(2.75rem, 15vw, 4.2rem);
+    }
 
     .navbar-custom .navbar-brand {
         max-width: calc(100vw - 7rem);
@@ -971,6 +1144,268 @@ html[data-high-contrast="true"] .site-main {
     .navbar-custom .nav li a {
         padding: 0.6rem 1rem;
         font-size: 0.75em;
+    }
+}
+
+.destination-gallery {
+    display: grid;
+    gap: 1.25rem;
+    margin: 2rem 0 3rem;
+}
+
+.destination-gallery figure {
+    display: grid;
+    grid-template-columns: minmax(180px, 38%) 1fr;
+    min-height: 12rem;
+    margin: 0;
+    overflow: hidden;
+    background: var(--site-card);
+    border: 1px solid var(--site-border);
+}
+
+.destination-gallery figure:nth-child(even) {
+    grid-template-columns: 1fr minmax(180px, 38%);
+}
+
+.destination-gallery figure:nth-child(even) img {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.destination-gallery figure:nth-child(even) figcaption {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.destination-gallery img {
+    display: block;
+    width: 100%;
+    height: 12rem;
+    object-fit: cover;
+}
+
+.destination-gallery figcaption {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.45rem;
+    padding: 1.25rem 1.5rem;
+    color: var(--site-muted);
+    font-size: 0.9rem;
+    line-height: 1.35;
+}
+
+.destination-gallery figcaption strong {
+    color: var(--site-ink);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.35rem;
+    font-weight: 400;
+}
+
+.destination-gallery figcaption small {
+    margin-top: 0.25rem;
+    color: var(--site-muted);
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.destination-map {
+    position: relative;
+    margin: 2rem 0 3rem;
+    overflow: hidden;
+    border: 1px solid var(--site-border);
+    background: var(--site-card);
+}
+
+.destination-map iframe {
+    display: block;
+    width: 100%;
+}
+
+.destination-map--explore,
+.destination-map--explore iframe {
+    height: 560px;
+}
+
+.destination-map__intro,
+.destination-map__card {
+    position: absolute;
+    z-index: 2;
+    color: var(--site-ink) !important;
+    background: rgba(255, 255, 255, 0.96);
+    border: 1px solid rgba(24, 55, 46, 0.18);
+    box-shadow: 0 12px 32px rgba(24, 55, 46, 0.18);
+    text-decoration: none !important;
+}
+
+.destination-map__intro {
+    top: 1.25rem;
+    left: 1.25rem;
+    width: 13rem;
+    padding: 1rem;
+}
+
+.destination-map__intro span {
+    display: block;
+    margin-bottom: 0.45rem;
+    color: #90612e;
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.destination-map__intro strong {
+    display: block;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.12rem;
+    line-height: 1.25;
+}
+
+.destination-map__card {
+    display: grid;
+    gap: 0.25rem;
+    width: 15.5rem;
+    padding: 0.85rem 1rem;
+}
+
+.destination-map__card strong {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.05rem;
+}
+
+.destination-map__card span {
+    color: var(--site-muted);
+    font-size: 0.78rem;
+    line-height: 1.35;
+}
+
+.destination-map__card--one { top: 8.5rem; left: 48%; }
+.destination-map__card--two { top: 15rem; right: 5%; }
+.destination-map__card--three { bottom: 3.5rem; left: 28%; }
+
+.destination-map__card:hover,
+.destination-map__card:focus-visible {
+    transform: translateY(-3px);
+    box-shadow: 0 16px 36px rgba(24, 55, 46, 0.24);
+}
+
+.visitor-note {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 1.25rem;
+}
+
+.visitor-note__eyebrow { grid-column: 1 / -1; }
+.visitor-note h2 { grid-column: 1; min-width: 13rem; }
+.visitor-note__text { grid-column: 2; align-self: end; }
+
+.site-main .post-container table,
+.post-container table,
+table {
+    display: table;
+    width: 100%;
+    max-width: 100%;
+    margin: 1.5rem 0 2rem;
+    border-collapse: collapse;
+    border-spacing: 0;
+    color: var(--site-ink);
+    background: var(--site-card);
+}
+
+.site-main .post-container table th,
+.site-main .post-container table td,
+.post-container table th,
+.post-container table td,
+table th,
+table td {
+    padding: 0.75rem 0.85rem;
+    border: 1px solid var(--site-border);
+    text-align: left;
+    vertical-align: top;
+}
+
+.site-main .post-container table th,
+.post-container table th,
+table th {
+    color: #ffffff;
+    background: var(--site-forest);
+    font-weight: 800;
+}
+
+.site-main .post-container table tbody tr:nth-child(even),
+.post-container table tbody tr:nth-child(even),
+table tbody tr:nth-child(even) {
+    background: rgba(36, 75, 62, 0.045);
+}
+
+@media (max-width: 767px) {
+    .destination-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-gallery figure,
+    .destination-gallery figure:nth-child(even) {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-gallery figure:nth-child(even) img,
+    .destination-gallery figure:nth-child(even) figcaption {
+        grid-column: 1;
+    }
+
+    .destination-gallery figure:nth-child(even) img {
+        grid-row: 1;
+    }
+
+    .destination-gallery figure:nth-child(even) figcaption {
+        grid-row: 2;
+    }
+
+    .destination-map {
+        height: 34rem;
+        overflow: hidden;
+    }
+
+    .destination-map--explore,
+    .destination-map--explore iframe {
+        height: 34rem;
+    }
+
+    .destination-map__intro {
+        width: 11rem;
+    }
+
+    .destination-map__card {
+        width: 13.5rem;
+    }
+
+    .destination-map__card--one {
+        top: 9.5rem;
+        left: 38%;
+    }
+
+    .destination-map__card--two {
+        top: 18rem;
+        right: 1rem;
+    }
+
+    .destination-map__card--three {
+        bottom: 1.5rem;
+        left: 1rem;
+    }
+
+    .visitor-note {
+        display: block;
+    }
+
+    .site-main .post-container table,
+    .post-container table,
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: normal;
     }
 }
 
