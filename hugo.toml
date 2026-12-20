@@ -1,4 +1,4 @@
-baseURL = 'https://github.io'
+baseURL = 'https://vinglemingle.github.io/Vistor-Berue-SIte/'
 locale = 'en-US'
 title = 'Blacksburg'
 theme = "hugo-theme-cleanwhite"
