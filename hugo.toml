@@ -22,3 +22,6 @@ additional_menus = [
 [caches]
   [caches.images]
     dir = ':cacheDir/images'
+
+[params]
+mainSections = ["things-to-do", "dining", "stay", "events", "weekend-guide"]
