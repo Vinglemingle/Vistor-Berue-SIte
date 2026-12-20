@@ -1,516 +1,0 @@
-<!DOCTYPE html>
-<html lang="en-US">
-<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    
-    <script>
-    (function() {
-        
-        
-        const autoTheme = false;
-        if (autoTheme) {
-            document.documentElement.setAttribute('data-auto-theme', 'true');
-        }
-
-        const theme = localStorage.getItem('cleanwhite-theme') ||
-                      (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-        document.documentElement.setAttribute('data-theme', theme);
-    })();
-    </script>
-
-    
-    <meta property="og:site_name" content="Blacksburg">
-    <meta property="og:type" content="article">
-
-    
-    <meta property="og:image" content="http://localhost:1313//img/blue-ridge-hero.svg">
-    <meta property="twitter:image" content="http://localhost:1313//img/blue-ridge-hero.svg" />
-    
-
-    
-    <meta name="title" content="Search" />
-    <meta property="og:title" content="Search" />
-    <meta property="twitter:title" content="Search" />
-    
-
-    
-    <meta name="description" content="Search Blacksburg visitor guides for places, activities, dining, events, and planning tips.">
-    <meta property="og:description" content="Search Blacksburg visitor guides for places, activities, dining, events, and planning tips." />
-    <meta property="twitter:description" content="Search Blacksburg visitor guides for places, activities, dining, events, and planning tips." />
-    
-
-    <meta property="og:url" content="http://localhost:1313/search/" />
-
-    
-    <meta property="twitter:card" content="summary" />
-    
-    
-
-    <meta name="keyword"  content="">
-    <link rel="shortcut icon" href="/img/favicon.ico">
-
-    <title>Search | Blacksburg, Virginia</title>
-
-    <link rel="canonical" href="/search/">
-
-    
-
-    
-    <link rel="stylesheet" href="/css/bootstrap.min.css">
-
-    
-    <link rel="stylesheet" href="/css/hugo-theme-cleanwhite.css">
-
-    
-    <link rel="stylesheet" href="/css/theme-variables.css">
-
-    
-    <link rel="stylesheet" href="/css/zanshang.min.css">
-
-    
-    <link rel="stylesheet" href="/css/font-awesome.all.min.css">
-
-    
-    
-    
-    <link rel="stylesheet" href="/css/home-header.css"><link rel="stylesheet" href="/css/visitor-planning.css">
-
-    
-    <script src="/js/jquery.min.js"></script>
-
-    
-    <script src="/js/bootstrap.min.js"></script>
-
-    
-    <script src="/js/hux-blog.min.js"></script>
-
-    
-    <script src="/js/lazysizes.min.js"></script>
-
-    
-    
-    <script src="/js/home-header.js"></script>
-    
-    <script src="/js/site-search.js"></script>
-    
-    <script src="/js/site-motion.js"></script>
-    
-
-</head>
-
-
-
-
-<nav class="navbar navbar-default navbar-custom navbar-fixed-top" aria-label="Main navigation">
-
-    <div class="container-fluid">
-        <div class="navbar-header page-scroll">
-            <button type="button" class="navbar-toggle" aria-expanded="false" aria-controls="huxblog_navbar" aria-label="Toggle navigation menu">
-                <span class="sr-only">Toggle navigation</span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-            </button>
-            <a class="navbar-brand" href="/">Blacksburg</a>
-        </div>
-        <div id="huxblog_navbar">
-            <div class="navbar-collapse">
-                <ul class="nav navbar-nav navbar-right" aria-label="Site menu">
-                    
-                    <li><a href="/" >Home</a></li>
-                    
-                        
-                    
-                    
-                    
-                    <li>
-                        <a href="/about/" >About</a>
-                    </li>
-                    
-                    
-                    <li>
-                        <a href="/things-to-do/" >Things to Do</a>
-                    </li>
-                    
-                    
-                    <li>
-                        <a href="/dining/" >Food &amp; Dining</a>
-                    </li>
-                    
-                    
-                    <li>
-                        <a href="/stay/" >Where to Stay</a>
-                    </li>
-                    
-                    
-                    <li>
-                        <a href="/events/" >Events</a>
-                    </li>
-                    
-                    
-                    <li>
-                        <a href="/weekend-guide/" >Weekend Guide</a>
-                    </li>
-                    
-                    
-                    <li>
-                        <a href="/plan-your-visit/" >Plan Your Visit</a>
-                    </li>
-                    
-                    <li><a href="/search" aria-label="Search this site"><i class="fa fa-search" aria-hidden="true"></i></a></li>
-                </ul>
-            </div>
-        </div>
-    </div>
-</nav>
-<script>
-    var $toggle = document.querySelector('.navbar-toggle');
-    var $navbar = document.querySelector('#huxblog_navbar');
-    var $collapse = document.querySelector('.navbar-collapse');
-
-    if ($toggle) {
-        $toggle.addEventListener('click', function () {
-            var isOpen = $navbar.className.indexOf('in') > 0;
-            if (isOpen) {
-                $navbar.className = ' ';
-                $toggle.setAttribute('aria-expanded', 'false');
-                setTimeout(function () {
-                    if ($navbar.className.indexOf('in') < 0) {
-                        $collapse.style.height = '0px';
-                    }
-                }, 400);
-            } else {
-                $collapse.style.height = 'auto';
-                $navbar.className += ' in';
-                $toggle.setAttribute('aria-expanded', 'true');
-            }
-        });
-    }
-
-    document.addEventListener('DOMContentLoaded', function () {
-        document.querySelectorAll('.navbar-collapse a').forEach(function (link) {
-            link.addEventListener('click', function () {
-                if ($navbar.className.indexOf('in') > 0) {
-                    $navbar.className = ' ';
-                    if ($toggle) {
-                        $toggle.setAttribute('aria-expanded', 'false');
-                    }
-                    setTimeout(function () {
-                        if ($navbar.className.indexOf('in') < 0) {
-                            $collapse.style.height = '0px';
-                        }
-                    }, 400);
-                }
-            });
-        });
-    });
-</script>
-
-
-
-<header class="intro-header" style="background-image: url('/img/blue-ridge-hero.svg')">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
-                <div class="site-heading">
-                    <h1>Search</h1>
-                </div>
-            </div>
-        </div>
-    </div>
-</header>
-
-
-
-<main id="main-content" class="site-main page-main">
-    <article class="page-article">
-        <div class="container page-content">
-            <section class="site-search content-panel" aria-labelledby="site-search-title">
-                <h2 id="site-search-title">Search the visitor guides</h2>
-                <p>Find ideas for campus, downtown, outdoor adventures, dining, and trip planning.</p>
-                <label for="site-search-input">What are you looking for?</label>
-                <input class="site-search__input" id="site-search-input" type="search" placeholder="Try campus, trails, or dining" autocomplete="off" aria-controls="site-search-results" aria-describedby="site-search-status">
-                <button class="site-search__clear" id="site-search-clear" type="button" hidden>Clear search</button>
-                <p class="site-search__status" id="site-search-status" role="status" aria-live="polite">Showing all visitor guides.</p>
-
-                <h3>Popular searches</h3>
-                <ul class="site-search__suggestions" aria-label="Popular search topics">
-                    <li><button type="button" data-search-query="Virginia Tech" aria-pressed="false">Virginia Tech</button></li>
-                    <li><button type="button" data-search-query="trails" aria-pressed="false">Trails &amp; outdoors</button></li>
-                    <li><button type="button" data-search-query="dining" aria-pressed="false">Food &amp; dining</button></li>
-                    <li><button type="button" data-search-query="events" aria-pressed="false">Events</button></li>
-                    <li><button type="button" data-search-query="lodging" aria-pressed="false">Places to stay</button></li>
-                    <li><button type="button" data-search-query="parking" aria-pressed="false">Visitor parking</button></li>
-                </ul>
-
-                <h3>Visitor guides</h3>
-                <ul class="site-search__results" id="site-search-results">
-                    
-                    <li class="site-search__result" data-search-result data-search-title="About Blacksburg" data-search-description="Get to know Blacksburg, Virginia: a welcoming college town with Appalachian scenery, local character, and room to explore." data-search-text="About Blacksburg Get to know Blacksburg, Virginia: a welcoming college town with Appalachian scenery, local character, and room to explore. Blacksburg sits in the New River Valley of Southwest Virginia, where the pace of Virginia Tech meets the quieter side of a mountain town. Spend a few hours walking campus, browsing downtown, catching a show, or finding fresh air outside town.
-Blacksburg, VirginiaA welcoming mountain town shaped by Virginia Tech and the New River Valley.Wikimedia CommonsVirginia TechExplore campus landmarks, open spaces, and visitor destinations around the university.Wikimedia CommonsAlexander Black HouseA local historic landmark with a story rooted in Blacksburg’s past.Wikimedia CommonsA town shaped by place Virginia Tech helps set the rhythm here. The campus brings in students, families, alumni, researchers, and visitors, while downtown offers a chance to browse, eat, and meet the community. Just beyond the blocks of town, wooded trails and ridgelines lead into the wider New River Valley.
-Start with what brings you here Campus &amp; communityMeet Hokie countryFind campus visit information, visitor parking guidance, and the Virginia Tech events calendar.Explore →Local characterMake time for downtownBrowse independent shops, find a place to eat, and enjoy the gathering spots around town.Explore →Wide open spacesGet out into the valleyFind trail ideas and outdoor inspiration for a day in the fresh air.Explore →A note for visitorsCome curious, leave flexibleCampus access, business hours, trail conditions, and event schedules can change. It is worth checking with the place you plan to visit, especially during a busy university weekend.
-Your visit starts here Browse things to do, find a meal in the dining guide, or use the visitor planner to turn a few ideas into a day out.
-">
-                        <a href="/about/">About Blacksburg</a>
-                        <p>Get to know Blacksburg, Virginia: a welcoming college town with Appalachian scenery, local character, and room to explore.</p>
-                    </li>
-                    
-                    <li class="site-search__result" data-search-result data-search-title="Events" data-search-description="Discover performances, campus events, Hokie sports, and community happenings during your Blacksburg visit." data-search-text="Events Discover performances, campus events, Hokie sports, and community happenings during your Blacksburg visit. An event can give a visit a little extra spark. You might catch a campus gathering, plan an evening around a performance, or find a local happening that keeps you in town longer.
-See what&rsquo;s happening The university calendarVirginia Tech eventsBrowse campus events, lectures, performances, and other listings.Explore →Visit &amp; exploreVirginia Tech visitor guideFind campus visit details, visitor parking information, and university events.Explore →Around the regionNew River Valley happeningsExplore regional visitor information and see what is happening nearby.Explore →Make an event part of your itinerary Before you go: Check the date, start time, venue address, tickets, age guidance, and accessibility information with the organizer. Plan the trip: Look into parking, arrival instructions, and transportation before event day. Book early: Major university events can fill lodging and stretch restaurant wait times. Leave a little room: Allow time for traffic, finding your seat, and a meal before or after. Schedules changeAlways confirm with the organizerEvent dates, ticket availability, venues, and entry requirements can change. Use the linked calendars for current information, then confirm the final details directly before traveling.
-No event on your dates? Blacksburg still makes a good day out. Explore campus, downtown, and nearby trails, find dinner on the dining guide, or shape an easy-going weekend in town.
-">
-                        <a href="/events/">Events</a>
-                        <p>Discover performances, campus events, Hokie sports, and community happenings during your Blacksburg visit.</p>
-                    </li>
-                    
-                    <li class="site-search__result" data-search-result data-search-title="Food &amp; Dining" data-search-description="Find coffee, casual meals, local favorites, and dinner ideas for your Blacksburg visit." data-search-text="Food & Dining Find coffee, casual meals, local favorites, and dinner ideas for your Blacksburg visit. Good food belongs in every Blacksburg itinerary. Plan for quick coffee before campus, an easy downtown lunch, or a sit-down dinner after a day outside, then search for the option that fits.
-Find your table An easy place to beginBrowse downtownLook for cafés and restaurants close to downtown shops.Explore →Between campus stopsEat near Virginia TechCheck nearby options, then confirm the route and opening hours before you go.Explore →Slow it downMake dinner the destinationExplore more of Blacksburg and leave time to enjoy the evening.Explore →Follow your appetite Coffee and breakfast: Start near downtown or campus, and confirm the kitchen opens early enough for your plans. A quick bite: Counter-service cafés and casual spots are a good bet when you want to get back outside. A longer lunch or dinner: Check the current menu and reserve a table when possible, especially during busy university weekends. Something different: Search for international cuisine, vegetarian choices, bakeries, or seasonal specials. Make dining part of the route Pair a downtown meal with a walk through local shops, grab a bite between campus stops, or stop for dinner after the Huckleberry Trail. Use the map above to compare locations and routes.
-A little planning goes a long wayCheck today&#39;s detailsMenus, hours, prices, reservation policies, and dietary accommodations can change. Confirm the details with the restaurant and mention allergies or other needs before ordering.
-Visiting on a game or event weekend? Popular event dates often mean fuller dining rooms and longer waits. Check the Virginia Tech events calendar, book ahead when you can, and keep another nearby option in mind. Need a place to stay too? Take a look at the lodging guide.
-">
-                        <a href="/dining/">Food &amp; Dining</a>
-                        <p>Find coffee, casual meals, local favorites, and dinner ideas for your Blacksburg visit.</p>
-                    </li>
-                    
-                    <li class="site-search__result" data-search-result data-search-title="Plan Your Visit" data-search-description="Build a flexible Blacksburg, Virginia visit with itinerary ideas, map links, Virginia Tech visitor information, and helpful planning tips." data-search-text="Plan Your Visit Build a flexible Blacksburg, Virginia visit with itinerary ideas, map links, Virginia Tech visitor information, and helpful planning tips. Make a plan that fits your interests and pace. Mix Virginia Tech, downtown, local food, and the New River Valley&rsquo;s outdoor spaces without trying to fit everything into one day.
-Get oriented Search for an address, business, or attraction to open the results in Google Maps. Start with a suggestion below or type your own destination:
-Search for a place in BlacksburgSearch mapsType to see suggestions, or pick one of these popular searches:
-Downtown BlacksburgVirginia Tech visitor parkingHuckleberry TrailCoffee &amp; breakfastPlaces to eatPlaces to stayExplore BlacksburgFind a neighborhood, campus landmark or trail.DowntownShops, cafés and local gathering spots.Virginia TechCampus visits, trails and Hokie landmarks.Huckleberry TrailPaved outdoor route through the region.Start downtownShops, cafés &amp; local flavorGet your bearings downtown and make a meal part of the stroll.Explore →Hokie countryVirginia Tech campusPlan a campus visit and check visitor parking before you arrive.Explore →Find your fresh airHuckleberry TrailFind trail access and maps for the paved route to Christiansburg.Explore →Itinerary ideas A day in Blacksburg Start downtown. Grab breakfast or coffee and explore along Main Street. Make time for campus. Walk through Virginia Tech and check the visitor guide for tours, highlights, and parking. Take a lunch break. Choose somewhere downtown or close to your next stop. Get outside. Walk or bike a section of the Huckleberry Trail after checking access and conditions. Leave the evening open. Find dinner, catch a performance, or attend a game if one is on the calendar. A weekend in the New River Valley Day one: Get oriented downtown, explore Virginia Tech, and settle in for dinner. If an event is on the calendar, leave time to enjoy it.
-Day two: Spend the morning on a trail or exploring the region. Stop back in Blacksburg for lunch and one last outing before heading home.
-These ideas are flexible rather than timed. Check travel times, opening hours, trail conditions, and parking before you set out.
-Hokie weekend?Book and plan aheadGames, commencement, and other Virginia Tech events can bring bigger crowds. Check the university events calendar before choosing dates, reserve lodging early, and confirm parking and arrival details with the venue.
-Before you go Check upcoming events and confirm dates, tickets, and venue information with the organizer. Browse places to eat and places to stay, then contact businesses for current hours, menus, availability, and policies. Save map links and confirm the exact address before traveling. For outdoor plans, review the weather, trail conditions, and posted access guidance. If you have accessibility or other specific needs, contact the destination in advance to confirm available accommodations. Frequently asked questions What should I see if I only have a few hours? Choose downtown Blacksburg or Virginia Tech&rsquo;s campus, depending on what interests you. Both work well with a meal, and you should check campus visitor information before going.
-Do I need to plan around Virginia Tech events? It can help. Campus events may affect lodging demand, traffic, parking, and availability. Check the university&rsquo;s current calendar and confirm travel details before you arrive.
-Can I get around without a car? It depends on your plans and where you are staying. Check current transit options, walking routes, and service schedules before counting on them.
-Are trails open year-round? Conditions and access can change with weather or maintenance. Check current trail information before heading out and choose footwear and clothing for the conditions.
-Where can I find current hours and prices? Hours, prices, and reservation policies can change. Confirm details directly with each restaurant, lodging provider, attraction, or event organizer.
-">
-                        <a href="/plan-your-visit/">Plan Your Visit</a>
-                        <p>Build a flexible Blacksburg, Virginia visit with itinerary ideas, map links, Virginia Tech visitor information, and helpful planning tips.</p>
-                    </li>
-                    
-                    <li class="site-search__result" data-search-result data-search-title="Things to Do" data-search-description="Explore Virginia Tech, downtown Blacksburg, the Huckleberry Trail, and outdoor adventures in the New River Valley." data-search-text="Things to Do Explore Virginia Tech, downtown Blacksburg, the Huckleberry Trail, and outdoor adventures in the New River Valley. A good Blacksburg day can mix campus, downtown, and a little time outside. Choose one main stop, then leave room to follow your curiosity.
-Blacksburg, VirginiaA welcoming mountain town shaped by Virginia Tech and the New River Valley.Wikimedia CommonsVirginia TechExplore campus landmarks, open spaces, and visitor destinations around the university.Wikimedia CommonsAlexander Black HouseA local historic landmark with a story rooted in Blacksburg’s past.Wikimedia CommonsExplore BlacksburgFind a neighborhood, campus landmark or trail.DowntownShops, cafés and local gathering spots.Virginia TechCampus visits, trails and Hokie landmarks.Huckleberry TrailPaved outdoor route through the region.Choose your adventure Walk, roll, wanderExplore the Huckleberry TrailThe paved trail connects Blacksburg and Christiansburg. Check its organization for current maps and conditions.Explore →A campus with characterVisit Virginia TechPlan a campus tour, look into visitor parking, and see the campus highlights.Explore →Art, music &amp; ideasSee what&#39;s onLook for performances, exhibitions, lectures, and other campus events.Explore →A little farther afieldExplore the New River ValleyFind regional ideas for hiking, biking, paddling, and scenic drives.Explore →Take campus at your own pace Virginia Tech&rsquo;s Blacksburg campus is open to visitors. The visit guide covers tours and campus highlights, and visitor parking information explains where to leave your car. For a game or another major event, make an arrival and parking plan before setting out.
-Find a little fresh air The Huckleberry Trail is a paved route between Blacksburg and Christiansburg. The trail organization describes it as a 15-mile trail within a broader regional trail system. Check maps and trail information for current access and conditions.
-For more outdoor ideas, browse the regional guide and Montgomery County visitor information. Distances, access, and seasonal conditions vary, so confirm details before heading out.
-Make room for a plan B Pair an outdoor stop with a downtown meal, browse the events calendar, or move a rainy-day plan indoors for a campus performance or museum visit. Confirm opening hours, tickets, and accessibility details directly with each destination.
-Plan with careA trail day is better with a quick checkCheck the weather, trail conditions, parking, and posted closures before setting out. Bring water and choose a route that suits your group and the day&rsquo;s conditions.
-Keep exploring Find places to eat on the dining guide, or turn your shortlist into a relaxed day or weekend itinerary.
-">
-                        <a href="/things-to-do/">Things to Do</a>
-                        <p>Explore Virginia Tech, downtown Blacksburg, the Huckleberry Trail, and outdoor adventures in the New River Valley.</p>
-                    </li>
-                    
-                    <li class="site-search__result" data-search-result data-search-title="Weekend Guide" data-search-description="A flexible weekend plan for Blacksburg, Virginia with downtown stops, campus time, trail ideas, and easy meal breaks." data-search-text="Weekend Guide A flexible weekend plan for Blacksburg, Virginia with downtown stops, campus time, trail ideas, and easy meal breaks. Blacksburg is easy to enjoy over a weekend without filling every hour. Pick one main activity for each day and leave room for coffee, a scenic walk, or an extra stop when something catches your eye.
-A weekend built for wandering Friday nightEase into townCheck in and enjoy an evening stroll around downtown or campus, followed by dinner.Explore →SaturdayChoose your main eventWalk campus, follow a trail, or browse local stops before dinner in town.Explore →SundayTake it slowStart with coffee and a scenic walk, then make time for one last stop before leaving.Explore →A simple two-day rhythm Day 1: Settle in and explore Check in and settle down. Give yourself a relaxed arrival before making another plan. Get to know downtown. Stop for coffee, browse a few storefronts, and enjoy a casual meal. Add a campus walk. Virginia Tech is a natural place to spend an afternoon or evening. Leave room for an event. Check the campus calendar for performances, talks, or game-day energy. Day 2: Follow the outdoors Head outside early. Choose a trail, scenic route, or relaxed walk in the valley. Plan a lunch break. Eat somewhere central and leave the afternoon open for browsing or resting. Come back to town. Add one more downtown stop, a treat, or a final meal before heading out. If weather changes Swap a trail walk for a campus visit or time spent browsing downtown. Keep an indoor option ready, such as a performance, museum, or coffee-and-shopping day. Check parking, traffic, and the event calendar before changing plans. Weekend tipBook early for packed datesMajor university events, commencement, and games can bring bigger crowds. Reserve lodging early, confirm parking details, and call ahead for dining if you want to keep the visit easy.
-What to bring Comfortable walking shoes for campus and trail days. Water and a layer for changing weather. Phone charger, map links, and reservation details if you have them. A flexible plan so you can stay out a little longer when the day feels right. Great weekend combinations Campus &#43; downtown: Start with Virginia Tech, then return to Main Street for dinner and shops. Trail &#43; coffee &#43; casual food: Head outside in the morning, unwind with coffee, and keep the rest of the day flexible. Game day &#43; local eats: Pair the event with downtown dining and leave time for pre- or post-game wandering. Low-key &#43; scenic: Choose a slower pace with a drive, a walk, and one favorite meal. Explore things to do, the dining guide, and the visitor planner to shape a weekend around what you enjoy.
-">
-                        <a href="/weekend-guide/">Weekend Guide</a>
-                        <p>A flexible weekend plan for Blacksburg, Virginia with downtown stops, campus time, trail ideas, and easy meal breaks.</p>
-                    </li>
-                    
-                    <li class="site-search__result" data-search-result data-search-title="Where to Stay" data-search-description="Choose a convenient place to stay in Blacksburg and plan ahead for university events, parking, and your itinerary." data-search-text="Where to Stay Choose a convenient place to stay in Blacksburg and plan ahead for university events, parking, and your itinerary. Choose a place that supports the kind of visit you have in mind: close to campus, within reach of downtown, or well positioned for the New River Valley. Compare locations and policies before booking.
-Find a convenient home base Near the actionSearch around campusCompare lodging near Virginia Tech and confirm the route, parking, and event-day access.Explore →Walkable plansStay near downtownFind a base that puts restaurants and shops within easy reach.Explore →Room to roamExplore the regionCompare options around the New River Valley if your plans reach beyond town.Explore →Busy datesLet the event calendar guide your timingUniversity events can affect room availability and prices. Check the Virginia Tech calendar before choosing dates, then ask the lodging provider to confirm current rates and policies.
-Build your stay around the trip See campus and outdoor ideas in the things-to-do guide, find your next meal on the dining page, and use the visitor planner to connect the stops.
-">
-                        <a href="/stay/">Where to Stay</a>
-                        <p>Choose a convenient place to stay in Blacksburg and plan ahead for university events, parking, and your itinerary.</p>
-                    </li>
-                    
-                </ul>
-                <p id="site-search-empty" hidden>No close matches. Try a shorter search or choose a popular topic.</p>
-            </section>
-        </div>
-    </article>
-</main>
-
-
-
-<footer>
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
-                <ul class="list-inline text-center">
-                    
-                    
-                    
-                    
-                    
-
-		            
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-            
-            
-            
-           
-             </ul>
-		<p class="copyright text-muted">
-                    Copyright &copy; Blacksburg 2026
-                    
-                </p>
-            </div>
-        </div>
-    </div>
-</footer>
-
-
-
-
-<script>
-    function loadAsync(u, c) {
-      var d = document, t = 'script',
-          o = d.createElement(t),
-          s = d.getElementsByTagName(t)[0];
-      o.src = u;
-      if (c) { o.addEventListener('load', function (e) { c(null, e); }, false); }
-      s.parentNode.insertBefore(o, s);
-    }
-</script>
-
-
-
-
-
-
-<script>
-    
-    if($('#tag_cloud').length !== 0){
-        loadAsync("/js/jquery.tagcloud.js",function(){
-            $.fn.tagcloud.defaults = {
-                
-                color: {start: '#bbbbee', end: '#0085a1'},
-            };
-            $('#tag_cloud a').tagcloud();
-        })
-    }
-</script>
-
-
-<script>
-    (function() {
-        function updateTagcloudColors() {
-            const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
-            const startColor = isDark ? '#808080' : '#bbbbee';
-            if($('#tag_cloud').length !== 0 && $.fn.tagcloud) {
-                $.fn.tagcloud.defaults = {
-                    color: {start: startColor, end: '#0085a1'},
-                };
-                $('#tag_cloud a').tagcloud();
-            }
-        }
-
-        
-        $(document).ready(function() {
-            updateTagcloudColors();
-        });
-
-        
-        const observer = new MutationObserver(function(mutations) {
-            mutations.forEach(function(mutation) {
-                if (mutation.attributeName === 'data-theme') {
-                    updateTagcloudColors();
-                }
-            });
-        });
-
-        observer.observe(document.documentElement, {
-            attributes: true,
-            attributeFilter: ['data-theme']
-        });
-    })();
-</script>
-
-
-<script>
-    loadAsync("https://cdn.jsdelivr.net/npm/fastclick@1.0.6/lib/fastclick.min.js", function(){
-        var $nav = document.querySelector("nav");
-        if($nav) FastClick.attach($nav);
-    })
-</script>
-
-
-<script src="/js/theme-toggle.js"></script>
-
-
-
-
-
-
-<script type="text/javascript">
-    function generateCatalog(selector) {
-
-        
-        
-        
-        
-            _containerSelector = 'div.post-container'
-        
-
-        
-        var P = $(_containerSelector), a, n, t, l, i, c;
-        a = P.find('h1,h2,h3,h4,h5,h6');
-
-        
-        $(selector).html('')
-
-        
-        a.each(function () {
-            n = $(this).prop('tagName').toLowerCase();
-            i = "#" + $(this).prop('id');
-            t = $(this).text();
-            c = $('<a href="' + i + '" rel="nofollow" title="' + t + '">' + t + '</a>');
-            l = $('<li class="' + n + '_nav"></li>').append(c);
-            $(selector).append(l);
-        });
-        return true;
-    }
-
-    generateCatalog(".catalog-body");
-
-    
-    $(".catalog-toggle").click((function (e) {
-        e.preventDefault();
-        $('.side-catalog').toggleClass("fold")
-    }))
-
-    
-
-
-    loadAsync("\/js\/jquery.nav.js", function () {
-        $('.catalog-body').onePageNav({
-            currentClass: "active",
-            changeHash: !1,
-            easing: "swing",
-            filter: "",
-            scrollSpeed: 700,
-            scrollOffset: 0,
-            scrollThreshold: .2,
-            begin: null,
-            end: null,
-            scrollChange: null,
-            padding: 80
-        });
-    });
-</script>
-
-
-
-
-
-
-
-</body>
-</html>
