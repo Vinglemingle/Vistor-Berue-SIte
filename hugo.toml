@@ -1,4 +1,4 @@
-baseURL = 'https://visitor.com/'
+baseURL = 'https://github.io'
 locale = 'en-US'
 title = 'Blacksburg'
 theme = "hugo-theme-cleanwhite"
