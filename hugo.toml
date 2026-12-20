@@ -10,6 +10,7 @@ description = "Plan a visit to Virginia Tech, downtown Blacksburg, local restaur
 SEOTitle = "Blacksburg, Virginia"
 custom_css = ["css/home-header.css", "css/visitor-planning.css"]
 custom_js = ["js/home-header.js", "js/site-search.js", "js/site-motion.js"]
+dark_mode_toggle = false
 additional_menus = [
   { title = "About", href = "about" },
   { title = "Things to Do", href = "things-to-do" },

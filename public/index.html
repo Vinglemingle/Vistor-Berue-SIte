@@ -1,24 +1,12 @@
 <!DOCTYPE html>
 <html lang="en-US">
-<head>
+<head><script src="/Vistor-Berue-SIte/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=Vistor-Berue-SIte/livereload" data-no-instant defer></script>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    
     <script>
-    (function() {
-        
-        
-        const autoTheme = false;
-        if (autoTheme) {
-            document.documentElement.setAttribute('data-auto-theme', 'true');
-        }
-
-        const theme = localStorage.getItem('cleanwhite-theme') ||
-                      (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-        document.documentElement.setAttribute('data-theme', theme);
-    })();
+    document.documentElement.setAttribute('data-theme', 'light');
     </script>
 
     
@@ -26,8 +14,8 @@
     <meta property="og:type" content="article">
 
     
-    <meta property="og:image" content="https://vinglemingle.github.io/Vistor-Berue-SIte//img/blue-ridge-hero.svg">
-    <meta property="twitter:image" content="https://vinglemingle.github.io/Vistor-Berue-SIte//img/blue-ridge-hero.svg" />
+    <meta property="og:image" content="http://localhost:1313/Vistor-Berue-SIte//img/blue-ridge-hero.svg">
+    <meta property="twitter:image" content="http://localhost:1313/Vistor-Berue-SIte//img/blue-ridge-hero.svg" />
     
 
     
@@ -42,7 +30,7 @@
     <meta property="twitter:description" content="Plan a visit to Virginia Tech, downtown Blacksburg, local restaurants, community events, and the New River Valley." />
     
 
-    <meta property="og:url" content="https://vinglemingle.github.io/Vistor-Berue-SIte/" />
+    <meta property="og:url" content="http://localhost:1313/Vistor-Berue-SIte/" />
 
     
     <meta property="twitter:card" content="summary" />
@@ -115,13 +103,13 @@
                 <span class="icon-bar"></span>
                 <span class="icon-bar"></span>
             </button>
-            <a class="navbar-brand" href="/">Blacksburg</a>
+            <a class="navbar-brand" href="/Vistor-Berue-SIte/">Blacksburg</a>
         </div>
         <div id="huxblog_navbar">
             <div class="navbar-collapse">
                 <ul class="nav navbar-nav navbar-right" aria-label="Site menu">
                     
-                    <li><a href="/" >Home</a></li>
+                    <li><a href="/Vistor-Berue-SIte/" aria-current="page">Home</a></li>
                     
                         
                     
@@ -220,7 +208,6 @@
                     <h1>Welcome to <span>Blacksburg, Virginia</span></h1>
                     <span class="subheading">Virginia Tech, downtown, and the New River Valley.</span>
                     <div class="hero-actions" aria-label="Featured visitor links">
-                        <a class="hero-action hero-action--primary" href="/Vistor-Berue-SIte/weekend-guide/">Plan a weekend <span aria-hidden="true">→</span></a>
                         <a class="hero-action hero-action--secondary" href="/Vistor-Berue-SIte/things-to-do/">Explore Blacksburg <span aria-hidden="true">→</span></a>
                     </div>
                 </div>
@@ -232,10 +219,14 @@
 
 
 <main id="main-content" class="site-main home-main">
-    <div class="container home-content">
-        <div class="row">
-            <div class="col-xs-12 post-container home-content__body content-panel">
-                <p>Welcome to Blacksburg, Virginia—a place where Virginia Tech energy meets small-town warmth. Spend the day strolling downtown, finding a good meal, taking in the campus, or following a trail into the New River Valley. From a quick campus visit to a full weekend of Hokie traditions and outdoor time, it is easy to settle into the town&rsquo;s relaxed rhythm.</p>
+    <div class="home-layout">
+        <aside class="home-sidebar home-sidebar--left" aria-label="Blacksburg photo">
+            <img src="/Vistor-Berue-SIte/img/blacksburg-sidebar.jpg" alt="Blacksburg, Virginia" loading="lazy">
+        </aside>
+        <div class="container home-content">
+            <div class="row">
+                <div class="col-xs-12 post-container home-content__body content-panel">
+                    <p>Welcome to Blacksburg, Virginia—a place where Virginia Tech energy meets small-town warmth. Spend the day strolling downtown, finding a good meal, taking in the campus, or following a trail into the New River Valley. From a quick campus visit to a full weekend of Hokie traditions and outdoor time, it is easy to settle into the town&rsquo;s relaxed rhythm.</p>
 <div class="destination-map destination-map--explore">
     <iframe
         title="Interactive map of Blacksburg, Virginia"
@@ -373,8 +364,12 @@
 <h2 id="make-your-own-itinerary">Make your own itinerary</h2>
 <p>The <a href="/Vistor-Berue-SIte/plan-your-visit/">Blacksburg visitor guide</a> brings together map searches, flexible itineraries, and practical tips. If you are new to town, <a href="/Vistor-Berue-SIte/about/">get to know Blacksburg</a> before you start exploring. For a ready-made two-day plan, take a look at the <a href="/Vistor-Berue-SIte/weekend-guide/">Weekend Guide</a>.</p>
 
+                </div>
             </div>
         </div>
+        <aside class="home-sidebar home-sidebar--right" aria-label="Virginia Tech photo">
+            <img src="/Vistor-Berue-SIte/img/virginia-tech-sidebar.jpg" alt="Alumni Mall at Virginia Tech" loading="lazy">
+        </aside>
     </div>
     
 <div data-pagefind-ignore="all" class="container">
@@ -539,9 +534,6 @@
         if($nav) FastClick.attach($nav);
     })
 </script>
-
-
-<script src="/Vistor-Berue-SIte/js/theme-toggle.js"></script>
 
 
 

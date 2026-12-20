@@ -193,11 +193,11 @@
     --site-forest: #244b3e;
     --site-forest-deep: #18372e;
     --site-gold: #a86f32;
-    --site-paper: #f7f5ef;
+    --site-paper: #dfe9df;
     --site-card: #ffffff;
     --site-ink: #18211d;
     --site-muted: #505951;
-    --site-border: #cbcfc7;
+    --site-border: #b9c8b8;
 }
 
 html[data-theme="light"] {
@@ -1213,9 +1213,41 @@ html[data-theme="light"] .navbar-custom .navbar-toggle .icon-bar {
     padding: 3.5rem 0 5rem;
 }
 
+.home-layout {
+    display: grid;
+    grid-template-columns: minmax(150px, 220px) minmax(0, 1320px) minmax(150px, 220px);
+    gap: clamp(1rem, 2vw, 2.5rem);
+    align-items: start;
+    width: min(100%, 1800px);
+    margin: 0 auto;
+}
+
+.home-sidebar {
+    position: relative;
+    top: auto;
+    overflow: hidden;
+    border: 1px solid var(--site-border);
+    box-shadow: 0 18px 48px rgba(24, 55, 46, 0.12);
+}
+
+.home-sidebar img {
+    display: block;
+    width: 100%;
+    height: clamp(260px, 36vw, 520px);
+    object-fit: cover;
+}
+
+.home-sidebar--left {
+    margin-top: 8rem;
+}
+
+.home-sidebar--right {
+    margin-top: 22rem;
+}
+
 .home-main .home-content {
     width: 100%;
-    max-width: 1360px;
+    max-width: 1320px;
 }
 
 .home-main .content-panel,
@@ -1260,6 +1292,22 @@ html[data-theme="light"] .navbar-custom .navbar-toggle .icon-bar {
 .home-main .feature-card {
     min-height: 12.5rem;
     padding: 1.75rem 1.5rem 1.5rem;
+    background: #ffffff;
+    border: 1px solid #b9c8b8;
+    border-left: 5px solid var(--site-forest);
+    box-shadow: 0 10px 28px rgba(24, 55, 46, 0.10);
+}
+
+.home-main .feature-card:nth-child(even) {
+    border-left-color: var(--site-gold);
+}
+
+.home-main .feature-card:hover,
+.home-main .feature-card:focus-visible {
+    background: #f3f7f1;
+    border-color: #244b3e;
+    border-left-color: #244b3e;
+    box-shadow: 0 16px 36px rgba(24, 55, 46, 0.18);
 }
 
 .home-main .home-content__body > h3 + ul {
@@ -1305,6 +1353,20 @@ html[data-theme="light"] .navbar-custom .navbar-toggle .icon-bar {
 
     .home-main .feature-grid {
         grid-template-columns: 1fr;
+    }
+
+    .home-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .home-sidebar {
+        position: static;
+        width: calc(100% - 2.5rem);
+        margin: 0 1.25rem;
+    }
+
+    .home-sidebar img {
+        height: 220px;
     }
 
     .home-main .content-panel,

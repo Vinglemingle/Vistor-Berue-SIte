@@ -7,7 +7,6 @@
                     <h1>Welcome to <span>Blacksburg, Virginia</span></h1>
                     <span class="subheading">{{ .Site.Params.slogan }}</span>
                     <div class="hero-actions" aria-label="Featured visitor links">
-                        <a class="hero-action hero-action--primary" href="{{ "weekend-guide/" | relURL }}">Plan a weekend <span aria-hidden="true">→</span></a>
                         <a class="hero-action hero-action--secondary" href="{{ "things-to-do/" | relURL }}">Explore Blacksburg <span aria-hidden="true">→</span></a>
                     </div>
                 </div>
@@ -19,12 +18,20 @@
 
 {{ define "main" }}
 <main id="main-content" class="site-main home-main">
-    <div class="container home-content">
-        <div class="row">
-            <div class="col-xs-12 post-container home-content__body content-panel">
-                {{ .Content }}
+    <div class="home-layout">
+        <aside class="home-sidebar home-sidebar--left" aria-label="Blacksburg photo">
+            <img src="{{ "img/blacksburg-sidebar.jpg" | relURL }}" alt="Blacksburg, Virginia" loading="lazy">
+        </aside>
+        <div class="container home-content">
+            <div class="row">
+                <div class="col-xs-12 post-container home-content__body content-panel">
+                    {{ .Content }}
+                </div>
             </div>
         </div>
+        <aside class="home-sidebar home-sidebar--right" aria-label="Virginia Tech photo">
+            <img src="{{ "img/virginia-tech-sidebar.jpg" | relURL }}" alt="Alumni Mall at Virginia Tech" loading="lazy">
+        </aside>
     </div>
     {{ partial "portfolio.html" . }}
 </main>
