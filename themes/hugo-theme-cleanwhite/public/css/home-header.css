@@ -1,0 +1,203 @@
+:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 2px;
+}
+
+.navbar-toggle,
+.navbar-brand,
+.navbar-nav a,
+#theme-toggle,
+button,
+input,
+select,
+textarea {
+    transition: outline-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.navbar-custom .navbar-toggle:focus-visible,
+.navbar-custom .navbar-brand:focus-visible,
+.navbar-custom .nav a:focus-visible,
+#theme-toggle:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 2px;
+}
+
+.navbar-custom {
+    background: #263b34;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.navbar-custom .navbar-nav.navbar-right {
+    margin-right: 1rem;
+}
+
+.navbar-custom .navbar-brand,
+.navbar-custom .nav li a {
+    color: #ffffff;
+}
+
+.navbar-custom .navbar-toggle .icon-bar {
+    background-color: #ffffff;
+}
+
+.navbar-custom .nav li a:hover,
+.navbar-custom .nav li a:focus {
+    color: #f5d98b;
+}
+
+html {
+    font-size: calc(100% * var(--accessibility-text-scale, 1));
+}
+
+body {
+    font-size: calc(17px * var(--accessibility-text-scale, 1));
+}
+
+.sidebar-container {
+    font-size: calc(15px * var(--accessibility-text-scale, 1));
+}
+
+html[data-high-contrast="true"] {
+    --color-bg: #000000;
+    --color-text-main: #ffffff;
+    --color-text-secondary: #ffffff;
+    --color-text-muted: #ffffff;
+    --color-primary: #ffff00;
+    --color-primary-light: #ffff00;
+    --color-border: #ffffff;
+    --color-border-light: #ffffff;
+    --color-border-dark: #ffffff;
+    --bg-input: #000000;
+    --bg-tag-cloud: #000000;
+    --bg-catalog-active: #000000;
+    --bg-mobile-menu: #000000;
+    --bg-tag-active: #333333;
+    --bg-tag-invert: #333333;
+    --bg-pager: #000000;
+    --bg-disabled: #000000;
+    --sidebar-text: #ffffff;
+    --sidebar-heading: #ffffff;
+    --navbar-text: #ffffff;
+    --navbar-text-hover: #ffff00;
+    --link-color: #ffff00;
+    --link-color-post: #ffff00;
+    --link-hover: #ffff00;
+    --tag-text: #ffffff;
+    --btn-default-text: #ffffff;
+    --caption-text: #ffffff;
+    --copyright-link: #ffff00;
+}
+
+html[data-high-contrast="true"] body,
+html[data-high-contrast="true"] .intro-header,
+html[data-high-contrast="true"] .container,
+html[data-high-contrast="true"] .post-container,
+html[data-high-contrast="true"] footer {
+    color: #ffffff !important;
+    background-color: #000000 !important;
+    transition: none !important;
+}
+
+html[data-high-contrast="true"] body * {
+    color: #ffffff !important;
+    transition: none !important;
+}
+
+html[data-high-contrast="true"] .intro-header {
+    background-image: none !important;
+}
+
+html[data-high-contrast="true"] .intro-header h1,
+html[data-high-contrast="true"] .intro-header .subheading {
+    color: #ffffff !important;
+}
+
+html[data-high-contrast="true"] .navbar-custom {
+    background: #000000 !important;
+}
+
+html[data-high-contrast="true"] a {
+    color: #ffff00 !important;
+    text-decoration: underline;
+}
+
+html[data-high-contrast="true"] .navbar-custom a {
+    color: #ffffff !important;
+}
+
+html[data-high-contrast="true"] .navbar-custom a,
+html[data-high-contrast="true"] .navbar-custom button {
+    color: #ffffff !important;
+}
+
+html[data-high-contrast="true"] :focus-visible {
+    outline-color: #c00000;
+}
+
+html[data-underline-links="true"] a {
+    text-decoration: underline !important;
+    text-underline-offset: 0.15em;
+}
+
+.home-header {
+    display: flex;
+    align-items: center;
+    height: clamp(360px, 62vh, 560px);
+    min-height: 0;
+    overflow: hidden;
+}
+
+.home-header .site-heading {
+    padding: 0;
+}
+
+.navbar-custom.is-fixed {
+    position: fixed;
+    top: 0;
+    background-color: #263b34;
+    border-bottom: 1px solid var(--color-border-light);
+    transform: translate3d(0, 0, 0);
+}
+
+.navbar-custom.is-fixed .navbar-brand,
+.navbar-custom.is-fixed .nav li a {
+    color: #ffffff;
+}
+
+.navbar-custom.is-fixed .navbar-toggle .icon-bar {
+    background-color: #ffffff;
+}
+
+.site-main {
+    display: block;
+}
+
+img,
+svg,
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+@media (max-width: 767px) {
+    .navbar-default .navbar-collapse {
+        width: 90vw;
+        max-width: 22rem;
+        max-height: 80vh;
+        overflow-y: auto;
+    }
+
+}

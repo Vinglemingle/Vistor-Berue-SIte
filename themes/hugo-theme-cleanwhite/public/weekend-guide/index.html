@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    
+    <script>
+    (function() {
+        
+        
+        const autoTheme = false;
+        if (autoTheme) {
+            document.documentElement.setAttribute('data-auto-theme', 'true');
+        }
+
+        const theme = localStorage.getItem('cleanwhite-theme') ||
+                      (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+    })();
+    </script>
+
+    
+    <meta property="og:site_name" content="Blacksburg">
+    <meta property="og:type" content="article">
+
+    
+    <meta property="og:image" content="http://localhost:1313//img/blue-ridge-hero.svg">
+    <meta property="twitter:image" content="http://localhost:1313//img/blue-ridge-hero.svg" />
+    
+
+    
+    <meta name="title" content="Weekend Guide" />
+    <meta property="og:title" content="Weekend Guide" />
+    <meta property="twitter:title" content="Weekend Guide" />
+    
+
+    
+    <meta name="description" content="A flexible weekend plan for Blacksburg, Virginia with downtown stops, campus time, trail ideas, and easy meal breaks.">
+    <meta property="og:description" content="A flexible weekend plan for Blacksburg, Virginia with downtown stops, campus time, trail ideas, and easy meal breaks." />
+    <meta property="twitter:description" content="A flexible weekend plan for Blacksburg, Virginia with downtown stops, campus time, trail ideas, and easy meal breaks." />
+    
+
+    <meta property="og:url" content="http://localhost:1313/weekend-guide/" />
+
+    
+    <meta property="twitter:card" content="summary" />
+    
+    
+
+    <meta name="keyword"  content="">
+    <link rel="shortcut icon" href="/img/favicon.ico">
+
+    <title>Weekend Guide | Blacksburg, Virginia</title>
+
+    <link rel="canonical" href="/weekend-guide/">
+
+    
+
+    
+    <link rel="stylesheet" href="/css/bootstrap.min.css">
+
+    
+    <link rel="stylesheet" href="/css/hugo-theme-cleanwhite.css">
+
+    
+    <link rel="stylesheet" href="/css/theme-variables.css">
+
+    
+    <link rel="stylesheet" href="/css/zanshang.min.css">
+
+    
+    <link rel="stylesheet" href="/css/font-awesome.all.min.css">
+
+    
+    
+    
+    <link rel="stylesheet" href="/css/home-header.css"><link rel="stylesheet" href="/css/visitor-planning.css">
+
+    
+    <script src="/js/jquery.min.js"></script>
+
+    
+    <script src="/js/bootstrap.min.js"></script>
+
+    
+    <script src="/js/hux-blog.min.js"></script>
+
+    
+    <script src="/js/lazysizes.min.js"></script>
+
+    
+    
+    <script src="/js/home-header.js"></script>
+    
+    <script src="/js/site-search.js"></script>
+    
+    <script src="/js/site-motion.js"></script>
+    
+
+</head>
+
+
+
+
+<nav class="navbar navbar-default navbar-custom navbar-fixed-top" aria-label="Main navigation">
+
+    <div class="container-fluid">
+        <div class="navbar-header page-scroll">
+            <button type="button" class="navbar-toggle" aria-expanded="false" aria-controls="huxblog_navbar" aria-label="Toggle navigation menu">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <a class="navbar-brand" href="/">Blacksburg</a>
+        </div>
+        <div id="huxblog_navbar">
+            <div class="navbar-collapse">
+                <ul class="nav navbar-nav navbar-right" aria-label="Site menu">
+                    
+                    <li><a href="/" >Home</a></li>
+                    
+                        
+                    
+                    
+                    
+                    <li>
+                        <a href="/about/" >About</a>
+                    </li>
+                    
+                    
+                    <li>
+                        <a href="/things-to-do/" >Things to Do</a>
+                    </li>
+                    
+                    
+                    <li>
+                        <a href="/dining/" >Food &amp; Dining</a>
+                    </li>
+                    
+                    
+                    <li>
+                        <a href="/stay/" >Where to Stay</a>
+                    </li>
+                    
+                    
+                    <li>
+                        <a href="/events/" >Events</a>
+                    </li>
+                    
+                    
+                    <li>
+                        <a href="/weekend-guide/" aria-current="page">Weekend Guide</a>
+                    </li>
+                    
+                    
+                    <li>
+                        <a href="/plan-your-visit/" >Plan Your Visit</a>
+                    </li>
+                    
+                    <li><a href="/search" aria-label="Search this site"><i class="fa fa-search" aria-hidden="true"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</nav>
+<script>
+    var $toggle = document.querySelector('.navbar-toggle');
+    var $navbar = document.querySelector('#huxblog_navbar');
+    var $collapse = document.querySelector('.navbar-collapse');
+
+    if ($toggle) {
+        $toggle.addEventListener('click', function () {
+            var isOpen = $navbar.className.indexOf('in') > 0;
+            if (isOpen) {
+                $navbar.className = ' ';
+                $toggle.setAttribute('aria-expanded', 'false');
+                setTimeout(function () {
+                    if ($navbar.className.indexOf('in') < 0) {
+                        $collapse.style.height = '0px';
+                    }
+                }, 400);
+            } else {
+                $collapse.style.height = 'auto';
+                $navbar.className += ' in';
+                $toggle.setAttribute('aria-expanded', 'true');
+            }
+        });
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('.navbar-collapse a').forEach(function (link) {
+            link.addEventListener('click', function () {
+                if ($navbar.className.indexOf('in') > 0) {
+                    $navbar.className = ' ';
+                    if ($toggle) {
+                        $toggle.setAttribute('aria-expanded', 'false');
+                    }
+                    setTimeout(function () {
+                        if ($navbar.className.indexOf('in') < 0) {
+                            $collapse.style.height = '0px';
+                        }
+                    }, 400);
+                }
+            });
+        });
+    });
+</script>
+
+
+
+<header class="intro-header" style="background-image: url('/img/blue-ridge-hero.svg')">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1 ">
+                <div class="site-heading">
+                    <h1>Weekend Guide</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+
+
+<main id="main-content" class="site-main page-main">
+    <article class="page-article">
+        <div class="container page-content">
+            <div class="row">
+                <div class="col-xs-12 post-container page-content__body content-panel">
+                
+                    <p>Blacksburg is easy to enjoy over a weekend without filling every hour. Pick one main activity for each day and leave room for coffee, a scenic walk, or an extra stop when something catches your eye.</p>
+<h2 id="a-weekend-built-for-wandering">A weekend built for wandering</h2>
+<div class="feature-grid">
+    
+<a class="feature-card" href="/dining/">
+    <span class="feature-card__eyebrow">Friday night</span>
+    <span class="feature-card__title">Ease into town</span>
+    <span class="feature-card__text">Check in and enjoy an evening stroll around downtown or campus, followed by dinner.</span>
+    <span class="feature-card__action">Explore <span aria-hidden="true">→</span></span>
+</a>
+
+<a class="feature-card" href="/things-to-do/">
+    <span class="feature-card__eyebrow">Saturday</span>
+    <span class="feature-card__title">Choose your main event</span>
+    <span class="feature-card__text">Walk campus, follow a trail, or browse local stops before dinner in town.</span>
+    <span class="feature-card__action">Explore <span aria-hidden="true">→</span></span>
+</a>
+
+<a class="feature-card" href="/plan-your-visit/">
+    <span class="feature-card__eyebrow">Sunday</span>
+    <span class="feature-card__title">Take it slow</span>
+    <span class="feature-card__text">Start with coffee and a scenic walk, then make time for one last stop before leaving.</span>
+    <span class="feature-card__action">Explore <span aria-hidden="true">→</span></span>
+</a>
+
+
+</div>
+
+<h2 id="a-simple-two-day-rhythm">A simple two-day rhythm</h2>
+<h3 id="day-1-settle-in-and-explore">Day 1: Settle in and explore</h3>
+<ol>
+<li><strong>Check in and settle down.</strong> Give yourself a relaxed arrival before making another plan.</li>
+<li><strong>Get to know downtown.</strong> Stop for coffee, browse a few storefronts, and enjoy a casual meal.</li>
+<li><strong>Add a campus walk.</strong> Virginia Tech is a natural place to spend an afternoon or evening.</li>
+<li><strong>Leave room for an event.</strong> Check the <a href="https://events.vt.edu/">campus calendar</a> for performances, talks, or game-day energy.</li>
+</ol>
+<h3 id="day-2-follow-the-outdoors">Day 2: Follow the outdoors</h3>
+<ol>
+<li><strong>Head outside early.</strong> Choose a trail, scenic route, or relaxed walk in the valley.</li>
+<li><strong>Plan a lunch break.</strong> Eat somewhere central and leave the afternoon open for browsing or resting.</li>
+<li><strong>Come back to town.</strong> Add one more downtown stop, a treat, or a final meal before heading out.</li>
+</ol>
+<h3 id="if-weather-changes">If weather changes</h3>
+<ul>
+<li>Swap a trail walk for a campus visit or time spent browsing downtown.</li>
+<li>Keep an indoor option ready, such as a performance, museum, or coffee-and-shopping day.</li>
+<li>Check parking, traffic, and the event calendar before changing plans.</li>
+</ul>
+<aside class="visitor-note">
+    <span class="visitor-note__eyebrow">Weekend tip</span>
+    <h2>Book early for packed dates</h2>
+    <p class="visitor-note__text">Major university events, commencement, and games can bring bigger crowds. Reserve lodging early, confirm parking details, and call ahead for dining if you want to keep the visit easy.</p>
+</aside>
+
+<h2 id="what-to-bring">What to bring</h2>
+<ul>
+<li>Comfortable walking shoes for campus and trail days.</li>
+<li>Water and a layer for changing weather.</li>
+<li>Phone charger, map links, and reservation details if you have them.</li>
+<li>A flexible plan so you can stay out a little longer when the day feels right.</li>
+</ul>
+<h2 id="great-weekend-combinations">Great weekend combinations</h2>
+<ul>
+<li><strong>Campus + downtown:</strong> Start with Virginia Tech, then return to Main Street for dinner and shops.</li>
+<li><strong>Trail + coffee + casual food:</strong> Head outside in the morning, unwind with coffee, and keep the rest of the day flexible.</li>
+<li><strong>Game day + local eats:</strong> Pair the event with downtown dining and leave time for pre- or post-game wandering.</li>
+<li><strong>Low-key + scenic:</strong> Choose a slower pace with a drive, a walk, and one favorite meal.</li>
+</ul>
+<p>Explore <a href="/things-to-do/">things to do</a>, the <a href="/dining/">dining guide</a>, and the <a href="/plan-your-visit/">visitor planner</a> to shape a weekend around what you enjoy.</p>
+
+                
+
+                
+
+
+
+
+                </div>
+            </div>
+        </div>
+    </article>
+</main>
+
+
+
+<footer>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+                <ul class="list-inline text-center">
+                    
+                    
+                    
+                    
+                    
+
+		            
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+            
+            
+            
+           
+             </ul>
+		<p class="copyright text-muted">
+                    Copyright &copy; Blacksburg 2026
+                    
+                </p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+
+
+<script>
+    function loadAsync(u, c) {
+      var d = document, t = 'script',
+          o = d.createElement(t),
+          s = d.getElementsByTagName(t)[0];
+      o.src = u;
+      if (c) { o.addEventListener('load', function (e) { c(null, e); }, false); }
+      s.parentNode.insertBefore(o, s);
+    }
+</script>
+
+
+
+
+
+
+<script>
+    
+    if($('#tag_cloud').length !== 0){
+        loadAsync("/js/jquery.tagcloud.js",function(){
+            $.fn.tagcloud.defaults = {
+                
+                color: {start: '#bbbbee', end: '#0085a1'},
+            };
+            $('#tag_cloud a').tagcloud();
+        })
+    }
+</script>
+
+
+<script>
+    (function() {
+        function updateTagcloudColors() {
+            const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+            const startColor = isDark ? '#808080' : '#bbbbee';
+            if($('#tag_cloud').length !== 0 && $.fn.tagcloud) {
+                $.fn.tagcloud.defaults = {
+                    color: {start: startColor, end: '#0085a1'},
+                };
+                $('#tag_cloud a').tagcloud();
+            }
+        }
+
+        
+        $(document).ready(function() {
+            updateTagcloudColors();
+        });
+
+        
+        const observer = new MutationObserver(function(mutations) {
+            mutations.forEach(function(mutation) {
+                if (mutation.attributeName === 'data-theme') {
+                    updateTagcloudColors();
+                }
+            });
+        });
+
+        observer.observe(document.documentElement, {
+            attributes: true,
+            attributeFilter: ['data-theme']
+        });
+    })();
+</script>
+
+
+<script>
+    loadAsync("https://cdn.jsdelivr.net/npm/fastclick@1.0.6/lib/fastclick.min.js", function(){
+        var $nav = document.querySelector("nav");
+        if($nav) FastClick.attach($nav);
+    })
+</script>
+
+
+<script src="/js/theme-toggle.js"></script>
+
+
+
+
+
+
+<script type="text/javascript">
+    function generateCatalog(selector) {
+
+        
+        
+        
+        
+            _containerSelector = 'div.post-container'
+        
+
+        
+        var P = $(_containerSelector), a, n, t, l, i, c;
+        a = P.find('h1,h2,h3,h4,h5,h6');
+
+        
+        $(selector).html('')
+
+        
+        a.each(function () {
+            n = $(this).prop('tagName').toLowerCase();
+            i = "#" + $(this).prop('id');
+            t = $(this).text();
+            c = $('<a href="' + i + '" rel="nofollow" title="' + t + '">' + t + '</a>');
+            l = $('<li class="' + n + '_nav"></li>').append(c);
+            $(selector).append(l);
+        });
+        return true;
+    }
+
+    generateCatalog(".catalog-body");
+
+    
+    $(".catalog-toggle").click((function (e) {
+        e.preventDefault();
+        $('.side-catalog').toggleClass("fold")
+    }))
+
+    
+
+
+    loadAsync("\/js\/jquery.nav.js", function () {
+        $('.catalog-body').onePageNav({
+            currentClass: "active",
+            changeHash: !1,
+            easing: "swing",
+            filter: "",
+            scrollSpeed: 700,
+            scrollOffset: 0,
+            scrollThreshold: .2,
+            begin: null,
+            end: null,
+            scrollChange: null,
+            padding: 80
+        });
+    });
+</script>
+
+
+
+
+
+
+
+</body>
+</html>

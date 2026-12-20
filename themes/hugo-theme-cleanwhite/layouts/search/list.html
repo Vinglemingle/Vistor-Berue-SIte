@@ -1,0 +1,51 @@
+{{ define "header" }}
+<header class="intro-header" style="background-image: url('{{ .Site.Params.header_image | relURL }}')">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+                <div class="site-heading">
+                    <h1>{{ .Title }}</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+{{ end }}
+
+{{ define "main" }}
+<main id="main-content" class="site-main page-main">
+    <article class="page-article">
+        <div class="container page-content">
+            <section class="site-search content-panel" aria-labelledby="site-search-title">
+                <h2 id="site-search-title">Search the visitor guides</h2>
+                <p>Find ideas for campus, downtown, outdoor adventures, dining, and trip planning.</p>
+                <label for="site-search-input">What are you looking for?</label>
+                <input class="site-search__input" id="site-search-input" type="search" placeholder="Try campus, trails, or dining" autocomplete="off" aria-controls="site-search-results" aria-describedby="site-search-status">
+                <button class="site-search__clear" id="site-search-clear" type="button" hidden>Clear search</button>
+                <p class="site-search__status" id="site-search-status" role="status" aria-live="polite">Showing all visitor guides.</p>
+
+                <h3>Popular searches</h3>
+                <ul class="site-search__suggestions" aria-label="Popular search topics">
+                    <li><button type="button" data-search-query="Virginia Tech" aria-pressed="false">Virginia Tech</button></li>
+                    <li><button type="button" data-search-query="trails" aria-pressed="false">Trails &amp; outdoors</button></li>
+                    <li><button type="button" data-search-query="dining" aria-pressed="false">Food &amp; dining</button></li>
+                    <li><button type="button" data-search-query="events" aria-pressed="false">Events</button></li>
+                    <li><button type="button" data-search-query="lodging" aria-pressed="false">Places to stay</button></li>
+                    <li><button type="button" data-search-query="parking" aria-pressed="false">Visitor parking</button></li>
+                </ul>
+
+                <h3>Visitor guides</h3>
+                <ul class="site-search__results" id="site-search-results">
+                    {{ range where .Site.RegularPages "Section" "!=" "search" }}
+                    <li class="site-search__result" data-search-result data-search-title="{{ .Title }}" data-search-description="{{ .Description }}" data-search-text="{{ printf "%s %s %s" .Title .Description .Plain | plainify }}">
+                        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+                        <p>{{ .Description }}</p>
+                    </li>
+                    {{ end }}
+                </ul>
+                <p id="site-search-empty" hidden>No close matches. Try a shorter search or choose a popular topic.</p>
+            </section>
+        </div>
+    </article>
+</main>
+{{ end }}

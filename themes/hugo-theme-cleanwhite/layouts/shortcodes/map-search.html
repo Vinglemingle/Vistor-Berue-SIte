@@ -1,0 +1,27 @@
+<form class="map-search-form" action="https://www.google.com/maps/search/" method="get" target="_blank" rel="noopener">
+    <input type="hidden" name="api" value="1">
+    <label for="blacksburg-map-query">Search for a place in Blacksburg</label>
+    <div class="map-search-form__controls">
+        <input id="blacksburg-map-query" name="query" type="search" list="blacksburg-map-suggestions" placeholder="Try campus, coffee, or a trail" autocomplete="off" aria-describedby="blacksburg-map-help" required>
+        <button type="submit">Search maps</button>
+    </div>
+    <datalist id="blacksburg-map-suggestions">
+        <option value="Downtown Blacksburg, Virginia">
+        <option value="Virginia Tech campus, Blacksburg">
+        <option value="Virginia Tech visitor parking">
+        <option value="Huckleberry Trail, Blacksburg">
+        <option value="Coffee shops in Blacksburg">
+        <option value="Restaurants in Blacksburg">
+        <option value="Hotels in Blacksburg">
+        <option value="Grocery stores in Blacksburg">
+    </datalist>
+    <p class="map-search-form__help" id="blacksburg-map-help">Type to see suggestions, or pick one of these popular searches:</p>
+    <ul class="map-search-form__suggestions" aria-label="Popular Blacksburg searches">
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Downtown+Blacksburg+Virginia" target="_blank" rel="noopener">Downtown Blacksburg</a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Virginia+Tech+visitor+parking" target="_blank" rel="noopener">Virginia Tech visitor parking</a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Huckleberry+Trail+Blacksburg" target="_blank" rel="noopener">Huckleberry Trail</a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Coffee+shops+Blacksburg+Virginia" target="_blank" rel="noopener">Coffee &amp; breakfast</a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Restaurants+Blacksburg+Virginia" target="_blank" rel="noopener">Places to eat</a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Hotels+Blacksburg+Virginia" target="_blank" rel="noopener">Places to stay</a></li>
+    </ul>
+</form>

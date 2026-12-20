@@ -1,0 +1,79 @@
+{{ if or (eq .Params.navstyle "invert") (eq .Params.headerstyle "text") }}
+<nav class="navbar navbar-default navbar-custom navbar-fixed-top invert" aria-label="Main navigation">
+{{ else }}
+<nav class="navbar navbar-default navbar-custom navbar-fixed-top" aria-label="Main navigation">
+{{ end }}
+    <div class="container-fluid">
+        <div class="navbar-header page-scroll">
+            <button type="button" class="navbar-toggle" aria-expanded="false" aria-controls="huxblog_navbar" aria-label="Toggle navigation menu">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <a class="navbar-brand" href="{{ "/" | relLangURL }}">{{ .Site.Title }}</a>
+        </div>
+        <div id="huxblog_navbar">
+            <div class="navbar-collapse">
+                <ul class="nav navbar-nav navbar-right" aria-label="Site menu">
+                    {{ $homeURL := "/" | relLangURL }}
+                    <li><a href="{{ $homeURL }}" {{ if eq $.RelPermalink $homeURL }}aria-current="page"{{ end }}>Home</a></li>
+                    {{ if not .Site.Params.omit_categories }}
+                        {{ range $name, $taxonomy := .Site.Taxonomies.categories }}
+                        <li><a href="{{ "categories/" | relLangURL }}{{ $name | urlize }}/">{{ $name }}</a></li>
+                        {{ end }}
+                    {{ end }}
+                    {{ range .Site.Params.additional_menus }}
+                    {{ $menuURL := .href | relLangURL }}
+                    <li>
+                        <a href="{{ $menuURL }}/" {{ if eq (strings.TrimSuffix "/" $.RelPermalink) (strings.TrimSuffix "/" $menuURL) }}aria-current="page"{{ end }}>{{ .title }}</a>
+                    </li>
+                    {{ end }}
+                    <li><a href="{{ "search" | relURL }}" aria-label="Search this site"><i class="fa fa-search" aria-hidden="true"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</nav>
+<script>
+    var $toggle = document.querySelector('.navbar-toggle');
+    var $navbar = document.querySelector('#huxblog_navbar');
+    var $collapse = document.querySelector('.navbar-collapse');
+
+    if ($toggle) {
+        $toggle.addEventListener('click', function () {
+            var isOpen = $navbar.className.indexOf('in') > 0;
+            if (isOpen) {
+                $navbar.className = ' ';
+                $toggle.setAttribute('aria-expanded', 'false');
+                setTimeout(function () {
+                    if ($navbar.className.indexOf('in') < 0) {
+                        $collapse.style.height = '0px';
+                    }
+                }, 400);
+            } else {
+                $collapse.style.height = 'auto';
+                $navbar.className += ' in';
+                $toggle.setAttribute('aria-expanded', 'true');
+            }
+        });
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('.navbar-collapse a').forEach(function (link) {
+            link.addEventListener('click', function () {
+                if ($navbar.className.indexOf('in') > 0) {
+                    $navbar.className = ' ';
+                    if ($toggle) {
+                        $toggle.setAttribute('aria-expanded', 'false');
+                    }
+                    setTimeout(function () {
+                        if ($navbar.className.indexOf('in') < 0) {
+                            $collapse.style.height = '0px';
+                        }
+                    }, 400);
+                }
+            });
+        });
+    });
+</script>
