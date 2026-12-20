@@ -11,13 +11,13 @@ SEOTitle = "Blacksburg, Virginia"
 custom_css = ["css/home-header.css", "css/visitor-planning.css"]
 custom_js = ["js/home-header.js", "js/site-search.js", "js/site-motion.js"]
 additional_menus = [
-  { title = "About", href = "/about" },
-  { title = "Things to Do", href = "/things-to-do" },
-  { title = "Food & Dining", href = "/dining" },
-  { title = "Where to Stay", href = "/stay" },
-  { title = "Events", href = "/events" },
-  { title = "Weekend Guide", href = "/weekend-guide" },
-  { title = "Plan Your Visit", href = "/plan-your-visit" },
+  { title = "About", href = "about" },
+  { title = "Things to Do", href = "things-to-do" },
+  { title = "Food & Dining", href = "dining" },
+  { title = "Where to Stay", href = "stay" },
+  { title = "Events", href = "events" },
+  { title = "Weekend Guide", href = weekend-guide" },
+  { title = "Plan Your Visit", href = "plan-your-visit" },
 ]
 mainSections = ["things-to-do", "dining", "stay", "events", "weekend-guide"]
 [caches]
